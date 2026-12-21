@@ -1,73 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <title>CrossTalk: The Defense Software Engineering Journal</title>
-    <style>
-        body {
-            /* Fallback fonts: Helvetica and generic sans-serif are added in case Arial is missing */
-            font-family: Arial, Helvetica, sans-serif;
-            font-size: 16px;
-            padding: 20px;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CrossTalk | The Journal of Defense Software Engineering</title>
+  <meta name="description" content="Read past issues of CrossTalk, an open access journal of defense software engineering. Meet the editors and find guidelines for submitting an article.">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<center><img width="500" src="CrossTalkLogo.png"></center>
+<body id="about">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap masthead">
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#editors">Editors</a>
+        <a href="https://calhoun.nps.edu/entities/series/fcb7e5ae-3429-46a2-b3b0-c7865552f1fe?spc.page=1&amp;spc.sf=dc.date.issued&amp;spc.sd=DESC">
+          Past Issues
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a href="#policies">Policies</a>
+      </nav>
+      <a class="button contact" href="mailto:CrossTalk@nps.edu">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+        <span>Contact</span>
+      </a>
+    </div>
+  </header>
 
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="title">
+      <div class="intro">
+        <p class="eyebrow">About the journal</p>
+        <h1 id="title">The Journal of <br>Defense Software <br>Engineering</h1>
+        <p class="summary">CrossTalk publishes research and practical insights on how defense organizations develop, secure, and operate software.</p>
+        <div class="actions">
+          <a class="button primary" href="https://calhoun.nps.edu/entities/series/fcb7e5ae-3429-46a2-b3b0-c7865552f1fe?spc.page=1&amp;spc.sf=dc.date.issued&amp;spc.sd=DESC">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"/></svg>
+            Browse Past Issues
+          </a>
+          <a class="button" href="#policies">
+            Submit an Article
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <img class="logo" src="CrossTalkLogo.png" width="1536" height="1024" alt="CrossTalk">
+    </section>
 
-<center>[About | Editors | Past Issues | Policies]</center>
-<p>
+    <div class="facts">
+      <ul class="wrap" aria-label="Journal facts">
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2c3 2 6 3 9 3v6q0 7-9 11-9-4-9-11V5q4.5 0 9-3Z"/><path d="m8 11 3 3 5-5"/></svg>
+          Peer reviewed
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0M12 15v2"/></svg>
+          Open access
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M15 8.5c-1.3-2.1-6-1.8-6 .9 0 3.3 6 1.6 6 5 0 2.7-4.6 3.1-6.4.8M12 5.5v2M12 16.5v2M4 20l4-4M16 8l4-4"/></svg>
+          No publication fees
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M7 2v5M17 2v5M3 10h18M8 14h1m3 0h1m3 0h.1M8 17h1m3 0h1"/></svg>
+          2–4 issues per year
+        </li>
+      </ul>
+    </div>
 
-<center>A scholarly journal dedicated to research and applied practice
-in defense software engineering. CrossTalk publishes peer-reviewed 
-articles focused on software 
-development, engineering methods, systems assurance, 
-AI-enabled systems, cybersecurity, acquisition, and operational software practices
-within the defense domain.
-CrossTalk is dedicated to presenting research and practical
-articles covering software development and engineering in the
-defense arena. Contributions are welcomed from academia,
-industry, and government organizations.
-Issues are published two to four times per year. All articles
-undergo peer review. The journal is open access and does not
-charge publication fees.</center>
- 
-<h2>Editor in Chief</h2>
-<ul style="list-style-type: none;">
-<li>Prof. Adam Pease, Naval Postgraduate School, Monterey, CA, USA
-</ul>
+    <section class="wrap section" id="editors" aria-labelledby="team-title">
+      <h2 id="team-title">Editorial Team</h2>
+      <div class="directory">
+        <div>
+          <h3>Editor in Chief</h3>
+          <ul>
+            <li><strong>Prof. Adam Pease</strong>Naval Postgraduate School<br>Monterey, CA, USA</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Editorial Board</h3>
+          <ul>
+            <li><strong>Lennis Burton</strong>CrossTalk Editor in Chief Emerita</li>
+            <li><strong>John Wood, PhD</strong>Naval Information Warfare Center Pacific<br>San Diego, CA, USA</li>
+            <li><strong>Eileen Wrubel</strong>CMU Software Engineering Institute<br>Pittsburgh, PA, USA</li>
+            <li><strong>David Webb</strong>ASRC Federal / NetCentric Inc<br>Hill AFB, UT, USA</li>
+            <li><strong>Jeff Schwalb</strong>NAVAIR<br>China Lake, CA, USA</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Associate Editors</h3>
+          <ul>
+            <li><strong>Prof. Richard Thompson</strong>US Naval Academy<br>Annapolis, MD, USA</li>
+            <li><strong>Prof. Mie-Sophia Elisabeth Augier</strong>Naval Postgraduate School<br>Monterey, CA, USA</li>
+            <li><strong>Glenn S. Tolentino, PhD</strong>SAIC<br>San Diego, CA, USA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-<h2>Editorial Board</h2>
-<ul style="list-style-type: none;">
-<li>Lennis Burton, CrossTalk Editor in Chief Emerita
-<li>John Wood, PhD, Naval Information Warfare Center Pacific, San Diego, CA, USA
-<li>Eileen Wrubel, CMU Software Engineering Institute, Pittsburgh, PA, USA
-<li>David Webb, ASRC Federal / NetCentric Inc, Hill AFB, UT, USA
-<li>Jeff Schwalb, Jeff Schwalb, NAVAIR, China Lake, CA, USA
-</uL>
+    <section class="authors" id="policies" aria-labelledby="author-title">
+      <div class="wrap section">
+        <div>
+          <h2 id="author-title">Submit an Article</h2>
+          <p>CrossTalk welcomes contributions from academia, industry, and government. Topics include software development and operations, engineering methods, systems assurance, AI-enabled systems, cybersecurity, and defense acquisition.</p>
+          <p>Review the journal’s authorship policy and the submission checklist in section 19. For questions about submitting a manuscript, email <a href="mailto:CrossTalk@nps.edu">CrossTalk@nps.edu</a>.</p>
+        </div>
+        <a class="button primary" href="CrossTalk_Policy.pdf">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></svg>
+          Journal Policies (PDF)
+        </a>
+      </div>
+    </section>
+  </main>
 
-<h2>Associate Editors</h2>
-
-<ul style="list-style-type: none;">
-<li>Prof. Richard Thompson, US Naval Academy, Annapolis, MD, USA
-<li>Prof. Mie-Sophia Elisabeth Augier, Naval Postgraduate School, Monterey, CA, USA
-<li>Glenn S. Tolentino, Ph.D., SAIC, San Diego, CA, USA,
-</ul>
-
- 
-<h2><a href="https://calhoun.nps.edu/entities/series/fcb7e5ae-3429-46a2-b3b0-c7865552f1fe?spc.page=1&spc.sf=dc.date.issued&spc.sd=DESC">Past Issues</a></h2>
-
-Learn about our policies and procedures for how to <a href="CrossTalk_Policy.pdf">submit an article</a> for the journal
-
-<p>
-<p>
-<p>
-<p>
-
-<a href="mailto:CrossTalk@nps.edu" className="underline underline-offset-4">CrossTalk@nps.edu</a>
-
+  <footer>
+    <div class="wrap">
+      <a href="mailto:CrossTalk@nps.edu">CrossTalk@nps.edu</a>
+      <a href="#about">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
 </body>
 </html>
-
