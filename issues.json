@@ -1,0 +1,1561 @@
+{
+  "journal": "CrossTalk: The Journal of Defense Software Engineering",
+  "issn": "2160-1593",
+  "source": "https://calhoun.nps.edu/entities/series/fcb7e5ae-3429-46a2-b3b0-c7865552f1fe",
+  "issues": [
+    {
+      "year": 2022,
+      "dateLabel": "February 2022",
+      "theme": "DevSecOps in Practice: Automating and Accelerating the Software Lifecycle",
+      "url": "https://calhoun.nps.edu/handle/10945/75130"
+    },
+    {
+      "year": 2021,
+      "dateLabel": "August 2021",
+      "theme": "Cyber Defense Practices",
+      "url": "https://calhoun.nps.edu/handle/10945/75131"
+    },
+    {
+      "year": 2021,
+      "dateLabel": "May 2021",
+      "theme": "The Profession",
+      "url": "https://calhoun.nps.edu/handle/10945/75132"
+    },
+    {
+      "year": 2020,
+      "dateLabel": "October 2020",
+      "theme": "Then and Now",
+      "url": "https://calhoun.nps.edu/handle/10945/75133"
+    },
+    {
+      "year": 2017,
+      "dateLabel": "July-August 2017",
+      "theme": "Model-Based Testing",
+      "url": "https://calhoun.nps.edu/handle/10945/75134"
+    },
+    {
+      "year": 2017,
+      "dateLabel": "May-June 2017",
+      "theme": "Operations & Maintenance",
+      "url": "https://calhoun.nps.edu/handle/10945/75135"
+    },
+    {
+      "year": 2017,
+      "dateLabel": "March-April 2017",
+      "theme": "Process Improvement Best Practices: Modern Process Trends",
+      "url": "https://calhoun.nps.edu/handle/10945/75136"
+    },
+    {
+      "year": 2017,
+      "dateLabel": "January-February 2017",
+      "theme": "Software's Greatest Hits and Misses",
+      "url": "https://calhoun.nps.edu/handle/10945/75137"
+    },
+    {
+      "year": 2016,
+      "dateLabel": "November-December 2016",
+      "theme": "Beyond the Agile Manifesto",
+      "url": "https://calhoun.nps.edu/handle/10945/75138"
+    },
+    {
+      "year": 2016,
+      "dateLabel": "September-October 2016",
+      "theme": "Supply Chain Risks in Critical Infrastructure",
+      "url": "https://calhoun.nps.edu/handle/10945/75139"
+    },
+    {
+      "year": 2016,
+      "dateLabel": "July-August 2016",
+      "theme": "CMMI The Agile Way",
+      "url": "https://calhoun.nps.edu/handle/10945/75140"
+    },
+    {
+      "year": 2016,
+      "dateLabel": "May-June 2016",
+      "theme": "Integration and Operability",
+      "url": "https://calhoun.nps.edu/handle/10945/75141"
+    },
+    {
+      "year": 2016,
+      "dateLabel": "March-April 2016",
+      "theme": "Cyber Workforce Issues",
+      "url": "https://calhoun.nps.edu/handle/10945/75142"
+    },
+    {
+      "year": 2016,
+      "dateLabel": "January-Februrary 2016",
+      "theme": "Software: A People Product",
+      "url": "https://calhoun.nps.edu/handle/10945/75143"
+    },
+    {
+      "year": 2015,
+      "dateLabel": "November-December 2015",
+      "theme": "Fusing IT & Real-Time Tactical",
+      "url": "https://calhoun.nps.edu/handle/10945/75144"
+    },
+    {
+      "year": 2015,
+      "dateLabel": "September-October 2015",
+      "theme": "Supply Chain Assurance",
+      "url": "https://calhoun.nps.edu/handle/10945/75145"
+    },
+    {
+      "year": 2015,
+      "dateLabel": "July-August 2015",
+      "theme": "Data Mining and Measurements",
+      "url": "https://calhoun.nps.edu/handle/10945/75146"
+    },
+    {
+      "year": 2015,
+      "dateLabel": "May-June 2015",
+      "theme": "What is a Software Engineer?",
+      "url": "https://calhoun.nps.edu/handle/10945/75147"
+    },
+    {
+      "year": 2015,
+      "dateLabel": "March-April 2015",
+      "theme": "Test & Diagnostics",
+      "url": "https://calhoun.nps.edu/handle/10945/75148"
+    },
+    {
+      "year": 2015,
+      "dateLabel": "January-February 2015",
+      "theme": "Software Education Today",
+      "url": "https://calhoun.nps.edu/handle/10945/75149"
+    },
+    {
+      "year": 2014,
+      "dateLabel": "November-December 2014",
+      "theme": "Software Engineering Tools and the Processes They Support",
+      "url": "https://calhoun.nps.edu/handle/10945/75150"
+    },
+    {
+      "year": 2014,
+      "dateLabel": "September-October 2014",
+      "theme": "Acquisition of Software-Reliant Capabilities",
+      "url": "https://calhoun.nps.edu/handle/10945/75151"
+    },
+    {
+      "year": 2014,
+      "dateLabel": "July-August 2014",
+      "theme": "High Maturity Organizational Characteristics",
+      "url": "https://calhoun.nps.edu/handle/10945/75152"
+    },
+    {
+      "year": 2014,
+      "dateLabel": "May-June 2014",
+      "theme": "The Immutable Laws of Software Development",
+      "url": "https://calhoun.nps.edu/handle/10945/75153"
+    },
+    {
+      "year": 2014,
+      "dateLabel": "March-April 2014",
+      "theme": "Mitigating Risks of Counterfeit and Tainted Components",
+      "url": "https://calhoun.nps.edu/handle/10945/75154"
+    },
+    {
+      "year": 2014,
+      "dateLabel": "January-Februrary 2014",
+      "theme": "Legacy System Software Sustainment",
+      "url": "https://calhoun.nps.edu/handle/10945/75155"
+    },
+    {
+      "year": 2013,
+      "dateLabel": "November-December 2013",
+      "theme": "Real-Time Information Assurance",
+      "url": "https://calhoun.nps.edu/handle/10945/75156"
+    },
+    {
+      "year": 2013,
+      "dateLabel": "September-October 2013",
+      "theme": "Securing the Cloud",
+      "url": "https://calhoun.nps.edu/handle/10945/75157"
+    },
+    {
+      "year": 2013,
+      "dateLabel": "July-August 2013",
+      "theme": "25th Anniversary",
+      "url": "https://calhoun.nps.edu/handle/10945/75158"
+    },
+    {
+      "year": 2013,
+      "dateLabel": "May-June 2013",
+      "theme": "Large Scale Agile",
+      "url": "https://calhoun.nps.edu/handle/10945/75159"
+    },
+    {
+      "year": 2013,
+      "dateLabel": "March-April 2013",
+      "theme": "Supply Chain Risk Management",
+      "url": "https://calhoun.nps.edu/handle/10945/75160"
+    },
+    {
+      "year": 2013,
+      "dateLabel": "January-Februrary 2013",
+      "theme": "Software Project Management Lessons Learned",
+      "url": "https://calhoun.nps.edu/handle/10945/75161"
+    },
+    {
+      "year": 2012,
+      "dateLabel": "November-December 2012",
+      "theme": "Publisher's Choice",
+      "url": "https://calhoun.nps.edu/handle/10945/75162"
+    },
+    {
+      "year": 2012,
+      "dateLabel": "September-October 2012",
+      "theme": "Resilient Cyber Ecosystem",
+      "url": "https://calhoun.nps.edu/handle/10945/75163"
+    },
+    {
+      "year": 2012,
+      "dateLabel": "July-August 2012",
+      "theme": "The End of the PC",
+      "url": "https://calhoun.nps.edu/handle/10945/75164"
+    },
+    {
+      "year": 2012,
+      "dateLabel": "May-June 2012",
+      "theme": "Rapid and Agile Stability",
+      "url": "https://calhoun.nps.edu/handle/10945/75165"
+    },
+    {
+      "year": 2012,
+      "dateLabel": "March-April 2012",
+      "theme": "Securing a Mobile World",
+      "url": "https://calhoun.nps.edu/handle/10945/75166"
+    },
+    {
+      "year": 2012,
+      "dateLabel": "January-Februrary 2012",
+      "theme": "High Maturity: The Payoff",
+      "url": "https://calhoun.nps.edu/handle/10945/75167"
+    },
+    {
+      "year": 2011,
+      "dateLabel": "November-December 2011",
+      "theme": "Publisher's Choice",
+      "url": "https://calhoun.nps.edu/handle/10945/75168"
+    },
+    {
+      "year": 2011,
+      "dateLabel": "September-October 2011",
+      "theme": "Protecting Against Predatory Practices",
+      "url": "https://calhoun.nps.edu/handle/10945/75169"
+    },
+    {
+      "year": 2011,
+      "dateLabel": "July-August 2011",
+      "theme": "Management Practices for Quality Products",
+      "url": "https://calhoun.nps.edu/handle/10945/75170"
+    },
+    {
+      "year": 2011,
+      "dateLabel": "May-June 2011",
+      "theme": "People Solutions to Software Problems",
+      "url": "https://calhoun.nps.edu/handle/10945/75171"
+    },
+    {
+      "year": 2011,
+      "dateLabel": "March-April 2011",
+      "theme": "The Rugged Software Manifesto",
+      "url": "https://calhoun.nps.edu/handle/10945/75172"
+    },
+    {
+      "year": 2011,
+      "dateLabel": "January-Februrary 2011",
+      "theme": "Data: Mining, Flow & Reliability",
+      "url": "https://calhoun.nps.edu/handle/10945/75173"
+    },
+    {
+      "year": 2010,
+      "dateLabel": "November-December 2010",
+      "theme": "Architechture Today",
+      "url": "https://calhoun.nps.edu/handle/10945/75174"
+    },
+    {
+      "year": 2010,
+      "dateLabel": "September-October 2010",
+      "theme": "Game-Changing Tools and Practices",
+      "url": "https://calhoun.nps.edu/handle/10945/75175"
+    },
+    {
+      "year": 2010,
+      "dateLabel": "July-August 2010",
+      "theme": "Catching Up With TSP",
+      "url": "https://calhoun.nps.edu/handle/10945/75176"
+    },
+    {
+      "year": 2010,
+      "dateLabel": "May-June 2010",
+      "theme": "Software Human Capital",
+      "url": "https://calhoun.nps.edu/handle/10945/75177"
+    },
+    {
+      "year": 2010,
+      "dateLabel": "March-April 2010",
+      "theme": "Systems Assurance: Preparation & Promise",
+      "url": "https://calhoun.nps.edu/handle/10945/75178"
+    },
+    {
+      "year": 2010,
+      "dateLabel": "January-Februrary 2010",
+      "theme": "CMMI: Getting a Handle on Process",
+      "url": "https://calhoun.nps.edu/handle/10945/75179"
+    },
+    {
+      "year": 2009,
+      "dateLabel": "November-December 2009",
+      "theme": "21st Century Defense",
+      "url": "https://calhoun.nps.edu/handle/10945/75180"
+    },
+    {
+      "year": 2009,
+      "dateLabel": "September-October 2009",
+      "theme": "Resilient Software",
+      "url": "https://calhoun.nps.edu/handle/10945/75181"
+    },
+    {
+      "year": 2009,
+      "dateLabel": "July-August 2009",
+      "theme": "Process Replication",
+      "url": "https://calhoun.nps.edu/handle/10945/75182"
+    },
+    {
+      "year": 2009,
+      "dateLabel": "May-June 2009",
+      "theme": "Rapid and Reliable Development: Getting Projects to the Field Faster Without Reducing Quality or Creating Risks",
+      "url": "https://calhoun.nps.edu/handle/10945/75183"
+    },
+    {
+      "year": 2009,
+      "dateLabel": "March-April 2009",
+      "theme": "Reinforcing Good Practices",
+      "url": "https://calhoun.nps.edu/handle/10945/75184"
+    },
+    {
+      "year": 2009,
+      "dateLabel": "Februrary 2009",
+      "theme": "Software & Systems Integration",
+      "url": "https://calhoun.nps.edu/handle/10945/75185"
+    },
+    {
+      "year": 2009,
+      "dateLabel": "January 2009",
+      "theme": "Engineering for Production",
+      "url": "https://calhoun.nps.edu/handle/10945/75186"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "December 2008",
+      "theme": "Data and Data Management",
+      "url": "https://calhoun.nps.edu/handle/10945/75187"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "November 2008",
+      "theme": "Interoperability",
+      "url": "https://calhoun.nps.edu/handle/10945/75188"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "October 2008",
+      "theme": "Fault-Tolerant Systems",
+      "url": "https://calhoun.nps.edu/handle/10945/75189"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "September 2008",
+      "theme": "Application Security",
+      "url": "https://calhoun.nps.edu/handle/10945/75190"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "August 2008",
+      "theme": "20th Anniverary Issue",
+      "url": "https://calhoun.nps.edu/handle/10945/75191"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "July 2008",
+      "theme": "Information Assurance",
+      "url": "https://calhoun.nps.edu/handle/10945/75192"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "June 2008",
+      "theme": "Software Quality",
+      "url": "https://calhoun.nps.edu/handle/10945/75193"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "May 2008",
+      "theme": "Lean Principles",
+      "url": "https://calhoun.nps.edu/handle/10945/75194"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "April 2008",
+      "theme": "Project Tracking",
+      "url": "https://calhoun.nps.edu/handle/10945/75195"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "March 2008",
+      "theme": "The Beginning",
+      "url": "https://calhoun.nps.edu/handle/10945/75196"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "February 2008",
+      "theme": "Small Projects, Big Issues",
+      "url": "https://calhoun.nps.edu/handle/10945/75197"
+    },
+    {
+      "year": 2008,
+      "dateLabel": "January 2008",
+      "theme": "Training and Education",
+      "url": "https://calhoun.nps.edu/handle/10945/75198"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "December 2007",
+      "theme": "Software Sustainment",
+      "url": "https://calhoun.nps.edu/handle/10945/75199"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "November 2007",
+      "theme": "Working as a Team",
+      "url": "https://calhoun.nps.edu/handle/10945/75200"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "October 2007",
+      "theme": "Systems Engineering: Some Assembly Required",
+      "url": "https://calhoun.nps.edu/handle/10945/75201"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "September 2007",
+      "theme": "Service-Oriented Architecture",
+      "url": "https://calhoun.nps.edu/handle/10945/75202"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "August 2007",
+      "theme": "Stories of Change",
+      "url": "https://calhoun.nps.edu/handle/10945/75203"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "July 2007",
+      "theme": "Enabling Technologies for Net-Centricity",
+      "url": "https://calhoun.nps.edu/handle/10945/75204"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "June 2007",
+      "theme": "COTS Integration",
+      "url": "https://calhoun.nps.edu/handle/10945/75205"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "May 2007",
+      "theme": "Software Acquisition",
+      "url": "https://calhoun.nps.edu/handle/10945/75206"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "April 2007",
+      "theme": "Agile Development",
+      "url": "https://calhoun.nps.edu/handle/10945/75207"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "March 2007",
+      "theme": "Software Security",
+      "url": "https://calhoun.nps.edu/handle/10945/75208"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "February 2007",
+      "theme": "CMMI",
+      "url": "https://calhoun.nps.edu/handle/10945/75209"
+    },
+    {
+      "year": 2007,
+      "dateLabel": "January 2007",
+      "theme": "Publisher's Choice",
+      "url": "https://calhoun.nps.edu/handle/10945/75210"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "December 2006",
+      "theme": "Requirements Engineering",
+      "url": "https://calhoun.nps.edu/handle/10945/75211"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "November 2006",
+      "theme": "Management Basics",
+      "url": "https://calhoun.nps.edu/handle/10945/75212"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "October 2006",
+      "theme": "Star Wars to Star Trak: Science Fiction Influencing Real World Technology",
+      "url": "https://calhoun.nps.edu/handle/10945/75213"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "September 2006",
+      "theme": "Software Assurance",
+      "url": "https://calhoun.nps.edu/handle/10945/75214"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "August 2006",
+      "theme": "ADA 2005",
+      "url": "https://calhoun.nps.edu/handle/10945/75215"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "July 2006",
+      "theme": "Net-Centricity",
+      "url": "https://calhoun.nps.edu/handle/10945/75216"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "June 2006",
+      "theme": "Why Projects Fail",
+      "url": "https://calhoun.nps.edu/handle/10945/75217"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "May 2006",
+      "theme": "Transforming: Business, Security, Warfighting",
+      "url": "https://calhoun.nps.edu/handle/10945/75218"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "April 2006",
+      "theme": "Alternate Mixes for CMMI",
+      "url": "https://calhoun.nps.edu/handle/10945/75219"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "March 2006",
+      "theme": "Personal Software Process and Team Software Process",
+      "url": "https://calhoun.nps.edu/handle/10945/75220"
+    },
+    {
+      "year": 2006,
+      "dateLabel": "February 2006",
+      "theme": "A New Twist on Today's Technology",
+      "url": "https://calhoun.nps.edu/handle/10945/75221"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "December 2005",
+      "theme": "Total Creation of a Software Project",
+      "url": "https://calhoun.nps.edu/handle/10945/75222"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "November 2005",
+      "theme": "Design: Architecture, Processes, Methods",
+      "url": "https://calhoun.nps.edu/handle/10945/75223"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "October 2005",
+      "theme": "Software Security",
+      "url": "https://calhoun.nps.edu/handle/10945/75224"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "September 2005",
+      "theme": "Top 5 Department of Defense Program Awards",
+      "url": "https://calhoun.nps.edu/handle/10945/75225"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "August 2005",
+      "theme": "Systems: Fielding Capabilities",
+      "url": "https://calhoun.nps.edu/handle/10945/75226"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "July 2005",
+      "theme": "Dancing with the Devil: Configuration Management & Test: Necessary Evils for Software Success",
+      "url": "https://calhoun.nps.edu/handle/10945/75227"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "June 2005",
+      "theme": "Reality Computing: Reliability, Functionality, Durability",
+      "url": "https://calhoun.nps.edu/handle/10945/75228"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "May 2005",
+      "theme": "Capabilities: Building, Protecting, Deploying",
+      "url": "https://calhoun.nps.edu/handle/10945/75229"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "April 2005",
+      "theme": "Cost Estimation",
+      "url": "https://calhoun.nps.edu/handle/10945/75230"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "March 2005",
+      "theme": "Team Software Process",
+      "url": "https://calhoun.nps.edu/handle/10945/75231"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "February 2005",
+      "theme": "Risk Management",
+      "url": "https://calhoun.nps.edu/handle/10945/75232"
+    },
+    {
+      "year": 2005,
+      "dateLabel": "January 2005",
+      "theme": "Open Source Software: Sharing From a Well of Ideas",
+      "url": "https://calhoun.nps.edu/handle/10945/75233"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "December 2004",
+      "theme": "Reuse",
+      "url": "https://calhoun.nps.edu/handle/10945/75234"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "November 2004",
+      "theme": "Software Toolbox: Techniques, Software Programs, Processes",
+      "url": "https://calhoun.nps.edu/handle/10945/75235"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "October 2004",
+      "theme": "Project Management",
+      "url": "https://calhoun.nps.edu/handle/10945/75236"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "September 2004",
+      "theme": "The Software Edge: Enabling the Warfighter",
+      "url": "https://calhoun.nps.edu/handle/10945/75237"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "August 2004",
+      "theme": "Orchestrating a Systems Approach",
+      "url": "https://calhoun.nps.edu/handle/10945/75238"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "July 2004",
+      "theme": "Top 5",
+      "url": "https://calhoun.nps.edu/handle/10945/75239"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "June 2004",
+      "theme": "Assessments & Certifications",
+      "url": "https://calhoun.nps.edu/handle/10945/75240"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "May 2004",
+      "theme": "Technology: Protecting America",
+      "url": "https://calhoun.nps.edu/handle/10945/75241"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "April 2004",
+      "theme": "Acquisition: The Quest for the Best Value",
+      "url": "https://calhoun.nps.edu/handle/10945/75242"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "March 2004",
+      "theme": "Software Process Improvement: A Disciplined Regimer for Success",
+      "url": "https://calhoun.nps.edu/handle/10945/75243"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "February 2004",
+      "theme": "Consultants: Can't Live With Them, Can't Live Without Them",
+      "url": "https://calhoun.nps.edu/handle/10945/75244"
+    },
+    {
+      "year": 2004,
+      "dateLabel": "January 2004",
+      "theme": "Information from Senior Leadership",
+      "url": "https://calhoun.nps.edu/handle/10945/75245"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "December 2003",
+      "theme": "Management Basics",
+      "url": "https://calhoun.nps.edu/handle/10945/75246"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "November 2003",
+      "theme": "Development of Real-Time Software",
+      "url": "https://calhoun.nps.edu/handle/10945/75247"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "October 2003",
+      "theme": "Information Sharing: The Challenge of Knowledge Transfer",
+      "url": "https://calhoun.nps.edu/handle/10945/75248"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "September 2003",
+      "theme": "Defect Management",
+      "url": "https://calhoun.nps.edu/handle/10945/75249"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "August 2003",
+      "theme": "Network-Centric Architecture",
+      "url": "https://calhoun.nps.edu/handle/10945/75250"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "July 2003",
+      "theme": "Top 5",
+      "url": "https://calhoun.nps.edu/handle/10945/75251"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "June 2003",
+      "theme": "Commercial and Military Applications Meet",
+      "url": "https://calhoun.nps.edu/handle/10945/75252"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "May 2003",
+      "theme": "Strategies and Technology",
+      "url": "https://calhoun.nps.edu/handle/10945/75253"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "April 2003",
+      "theme": "The People Variable",
+      "url": "https://calhoun.nps.edu/handle/10945/75254"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "March 2003",
+      "theme": "The Case of Quality Software",
+      "url": "https://calhoun.nps.edu/handle/10945/75255"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "February 2003",
+      "theme": "Programming Languages",
+      "url": "https://calhoun.nps.edu/handle/10945/75256"
+    },
+    {
+      "year": 2003,
+      "dateLabel": "January 2003",
+      "theme": "Back to Basics: Learning the Basic Steps of Software Engineering",
+      "url": "https://calhoun.nps.edu/handle/10945/75257"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "December 2002",
+      "theme": "Year of the Engineer and Scientist",
+      "url": "https://calhoun.nps.edu/handle/10945/75258"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "November 2002",
+      "theme": "Publisher's Choice",
+      "url": "https://calhoun.nps.edu/handle/10945/75259"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "October 2002",
+      "theme": "Agile Software Development",
+      "url": "https://calhoun.nps.edu/handle/10945/75260"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "September 2002",
+      "theme": "Team Software Process",
+      "url": "https://calhoun.nps.edu/handle/10945/75261"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "August 2002",
+      "theme": "Software Acquisition: A Blueprint for Buying and Building Successfully",
+      "url": "https://calhoun.nps.edu/handle/10945/75262"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "July 2002",
+      "theme": "Information Assurance",
+      "url": "https://calhoun.nps.edu/handle/10945/75263"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "June 2002",
+      "theme": "Software Estimation: One Size Fits All?",
+      "url": "https://calhoun.nps.edu/handle/10945/75264"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "May 2002",
+      "theme": "Forging the Future of Defense Through Technology",
+      "url": "https://calhoun.nps.edu/handle/10945/75265"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "April 2002",
+      "theme": "Risky Requirements",
+      "url": "https://calhoun.nps.edu/handle/10945/75266"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "March 2002",
+      "theme": "Software by Numbers",
+      "url": "https://calhoun.nps.edu/handle/10945/75267"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "February 2002",
+      "theme": "CMMI: Capability Maturity Model Integrations",
+      "url": "https://calhoun.nps.edu/handle/10945/75268"
+    },
+    {
+      "year": 2002,
+      "dateLabel": "January 2002",
+      "theme": "Top 5",
+      "url": "https://calhoun.nps.edu/handle/10945/75269"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "December 2000",
+      "theme": "Overcoming Obstacles Through Project Management",
+      "url": "https://calhoun.nps.edu/handle/10945/75270"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "November 2000",
+      "theme": "Software Acquisition: On Time, On Budget, Without Getting Fleeced",
+      "url": "https://calhoun.nps.edu/handle/10945/75271"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "October 2000",
+      "theme": "Lock Out Network Predators",
+      "url": "https://calhoun.nps.edu/handle/10945/75272"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "September 2000",
+      "theme": "Commercial Off the Shelf",
+      "url": "https://calhoun.nps.edu/handle/10945/75273"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "August 2000",
+      "theme": "Process Improvement: Bringing It All to the Table",
+      "url": "https://calhoun.nps.edu/handle/10945/75274"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "July 2000",
+      "theme": "CMMI: Process Alchemy",
+      "url": "https://calhoun.nps.edu/handle/10945/75275"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "June 2000",
+      "theme": "Keeping Time with PSP & TSP",
+      "url": "https://calhoun.nps.edu/handle/10945/75276"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "May 2000",
+      "theme": "F-22: Into the Future",
+      "url": "https://calhoun.nps.edu/handle/10945/75277"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "April 2000",
+      "theme": "Cost Estimation",
+      "url": "https://calhoun.nps.edu/handle/10945/75278"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "March 2000",
+      "theme": "Education & Training",
+      "url": "https://calhoun.nps.edu/handle/10945/75279"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "February 2000",
+      "theme": "Risk Management Ahead",
+      "url": "https://calhoun.nps.edu/handle/10945/75280"
+    },
+    {
+      "year": 2000,
+      "dateLabel": "January 2000",
+      "theme": "Discovering Lessons Learned",
+      "url": "https://calhoun.nps.edu/handle/10945/75281"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "December 1999",
+      "theme": "The Evolution of Software",
+      "url": "https://calhoun.nps.edu/handle/10945/75283"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "November 1999",
+      "theme": "Managing Change in Your Culture",
+      "url": "https://calhoun.nps.edu/handle/10945/75284"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "October 1999",
+      "theme": "Learning Best Practices",
+      "url": "https://calhoun.nps.edu/handle/10945/75285"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "September 1999",
+      "theme": "Providing a Common Platform for Building Interoperable Systems",
+      "url": "https://calhoun.nps.edu/handle/10945/75286"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "August 1999",
+      "theme": "Software Acquisition: What Are You in the Market for?",
+      "url": "https://calhoun.nps.edu/handle/10945/75287"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "July 1999",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75288"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "June 1999",
+      "theme": "Gauging Your Metrics Plan",
+      "url": "https://calhoun.nps.edu/handle/10945/75289"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "May 1999",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75290"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "April 1999",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75291"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "March 1999",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75292"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "February 1999",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75293"
+    },
+    {
+      "year": 1999,
+      "dateLabel": "January 1999",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75294"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "December 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75295"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "November 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75296"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "October 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75297"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "September 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75298"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "August 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75299"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "July 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75300"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "June 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75301"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "May 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75302"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "April 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75303"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "March 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75304"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "February 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75305"
+    },
+    {
+      "year": 1998,
+      "dateLabel": "January 1998",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75306"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "December 1997",
+      "theme": "Going to Battle with ADA",
+      "url": "https://calhoun.nps.edu/handle/10945/75307"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "November 1997",
+      "theme": "New Systems",
+      "url": "https://calhoun.nps.edu/handle/10945/75308"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "October 1997",
+      "theme": "Software Testing",
+      "url": "https://calhoun.nps.edu/handle/10945/75309"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "September 1997",
+      "theme": "The Software Factory",
+      "url": "https://calhoun.nps.edu/handle/10945/75310"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "August 1997",
+      "theme": "It Ain't Easy Being Mature",
+      "url": "https://calhoun.nps.edu/handle/10945/75311"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "July 1997",
+      "theme": "STC",
+      "url": "https://calhoun.nps.edu/handle/10945/75312"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "June 1997",
+      "theme": "Tasty OOs: A Nutritious Part of Every Software Engineering Program",
+      "url": "https://calhoun.nps.edu/handle/10945/75313"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "May 1997",
+      "theme": "Is COTS Worthy of Worship?",
+      "url": "https://calhoun.nps.edu/handle/10945/75314"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "April 1997",
+      "theme": "Risk Management: Finding and Diffusing Problems Before They Explode",
+      "url": "https://calhoun.nps.edu/handle/10945/75315"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "March 1997",
+      "theme": "Software Acquisition Management",
+      "url": "https://calhoun.nps.edu/handle/10945/75316"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "February 1997",
+      "theme": "Hot Decaffeinated Java",
+      "url": "https://calhoun.nps.edu/handle/10945/75317"
+    },
+    {
+      "year": 1997,
+      "dateLabel": "January 1997",
+      "theme": "Software Process Proverbs That Will Change Your Fortune",
+      "url": "https://calhoun.nps.edu/handle/10945/75318"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "December 1996",
+      "theme": "Brain on PSP",
+      "url": "https://calhoun.nps.edu/handle/10945/75319"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "November 1996",
+      "theme": "The World's Computer Systems Held Hostage by the Year 2000 Crisis",
+      "url": "https://calhoun.nps.edu/handle/10945/75320"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "October 1996",
+      "theme": "Mission Possible",
+      "url": "https://calhoun.nps.edu/handle/10945/75321"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "September 1996",
+      "theme": "The New Wave in Acquisition Reform",
+      "url": "https://calhoun.nps.edu/handle/10945/75322"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "August 1996",
+      "theme": "Has Your Software Grown Out of Control?",
+      "url": "https://calhoun.nps.edu/handle/10945/75323"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "July 1996",
+      "theme": "ADA vs. C++: The Battle for Software Supremacy",
+      "url": "https://calhoun.nps.edu/handle/10945/75324"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "June 1996",
+      "theme": "Multiparadigm Intelligent Information Systems",
+      "url": "https://calhoun.nps.edu/handle/10945/75325"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "May 1996",
+      "theme": "STC",
+      "url": "https://calhoun.nps.edu/handle/10945/75326"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "April 1996",
+      "theme": "The New Tailored Look for Software",
+      "url": "https://calhoun.nps.edu/handle/10945/75327"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "March 1996",
+      "theme": "1999+1=1900?: The Turn of the Century Might Be a Problem for Your Computer",
+      "url": "https://calhoun.nps.edu/handle/10945/75328"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "February 1996",
+      "theme": "The National Software Data and Information Repository",
+      "url": "https://calhoun.nps.edu/handle/10945/75329"
+    },
+    {
+      "year": 1996,
+      "dateLabel": "January 1996",
+      "theme": "Making Four Million Lines of Code Fly: Boeing Takes Off With ADA",
+      "url": "https://calhoun.nps.edu/handle/10945/75330"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "November-December 1995",
+      "theme": "What's on Your Horizon?",
+      "url": "https://calhoun.nps.edu/handle/10945/75331"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "October 1995",
+      "theme": "Translating C++ into ADA 95",
+      "url": "https://calhoun.nps.edu/handle/10945/75332"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "September 1995",
+      "theme": "The Software Bill of Rights: Anno 1995",
+      "url": "https://calhoun.nps.edu/handle/10945/75333"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "August 1995",
+      "theme": "Transforming the Workplace into a Learning Organization",
+      "url": "https://calhoun.nps.edu/handle/10945/75334"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "July 1995",
+      "theme": "Hit the Process Improvement Jackpot",
+      "url": "https://calhoun.nps.edu/handle/10945/75335"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "June 1995",
+      "theme": "Serial Code",
+      "url": "https://calhoun.nps.edu/handle/10945/75336"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "May 1995",
+      "theme": "The Seventh Annual Software Technology Conference",
+      "url": "https://calhoun.nps.edu/handle/10945/75337"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "April 1995",
+      "theme": "Lessons Learned From Implementing Requirements Traceability",
+      "url": "https://calhoun.nps.edu/handle/10945/75338"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "March 1995",
+      "theme": "ADA 95 Takes on the World!",
+      "url": "https://calhoun.nps.edu/handle/10945/75339"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "February 1995",
+      "theme": "Software Development Plans",
+      "url": "https://calhoun.nps.edu/handle/10945/75340"
+    },
+    {
+      "year": 1995,
+      "dateLabel": "January 1995",
+      "theme": "Team Risk Management",
+      "url": "https://calhoun.nps.edu/handle/10945/75341"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "December 1994",
+      "theme": "Complexity",
+      "url": "https://calhoun.nps.edu/handle/10945/75342"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "November 1994",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75343"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "October 1994",
+      "theme": "Effort, Time, Personnel, Funds",
+      "url": "https://calhoun.nps.edu/handle/10945/75344"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "September 1994",
+      "theme": "Reuse",
+      "url": "https://calhoun.nps.edu/handle/10945/75345"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "August 1994",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75346"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "July 1994",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75347"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "June 1994",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75348"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "May 1994",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75349"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "April 1994",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75350"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "March 1994",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75351"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "February 1994",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75352"
+    },
+    {
+      "year": 1994,
+      "dateLabel": "January 1994",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75353"
+    },
+    {
+      "year": 1993,
+      "dateLabel": "December 1993",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75354"
+    },
+    {
+      "year": 1993,
+      "dateLabel": "Special Edition 1993",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75355"
+    },
+    {
+      "year": 1993,
+      "dateLabel": "January 1993",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75356"
+    },
+    {
+      "year": 1992,
+      "dateLabel": "December 1992",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75357"
+    },
+    {
+      "year": 1992,
+      "dateLabel": "November 1992",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75358"
+    },
+    {
+      "year": 1992,
+      "dateLabel": "October 1992",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75359"
+    },
+    {
+      "year": 1992,
+      "dateLabel": "September 1992",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75360"
+    },
+    {
+      "year": 1992,
+      "dateLabel": "August 1992",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75361"
+    },
+    {
+      "year": 1992,
+      "dateLabel": "June-July 1992",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75362"
+    },
+    {
+      "year": 1992,
+      "dateLabel": "April-May 1992",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75363"
+    },
+    {
+      "year": 1992,
+      "dateLabel": "March 1992",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75364"
+    },
+    {
+      "year": 1992,
+      "dateLabel": "February 1992",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75365"
+    },
+    {
+      "year": 1992,
+      "dateLabel": "January 1992",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75366"
+    },
+    {
+      "year": 1991,
+      "dateLabel": "December 1991",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75367"
+    },
+    {
+      "year": 1991,
+      "dateLabel": "October-November 1991",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75368"
+    },
+    {
+      "year": 1991,
+      "dateLabel": "August-September 1991",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75369"
+    },
+    {
+      "year": 1991,
+      "dateLabel": "July 1991",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75370"
+    },
+    {
+      "year": 1991,
+      "dateLabel": "June 1991",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75371"
+    },
+    {
+      "year": 1991,
+      "dateLabel": "May 1991",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75372"
+    },
+    {
+      "year": 1991,
+      "dateLabel": "April 1991",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75373"
+    },
+    {
+      "year": 1991,
+      "dateLabel": "March 1991",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75374"
+    },
+    {
+      "year": 1991,
+      "dateLabel": "February 1991",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75375"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "December 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75376"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "November 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75377"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "October 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75378"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "September 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75379"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "August 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75380"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "July 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75381"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "May 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75382"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "April 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75383"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "March 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75384"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "February 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75385"
+    },
+    {
+      "year": 1990,
+      "dateLabel": "January 1990",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75386"
+    },
+    {
+      "year": 1989,
+      "dateLabel": "April 1989",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75387"
+    },
+    {
+      "year": 1989,
+      "dateLabel": "February 1989",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75388"
+    },
+    {
+      "year": 1989,
+      "dateLabel": "January 1989",
+      "theme": null,
+      "url": "https://calhoun.nps.edu/handle/10945/75389"
+    }
+  ]
+}

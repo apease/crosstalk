@@ -1,0 +1,20 @@
+# CrossTalk: The Journal of Defense Software Engineering
+
+> CrossTalk is a peer-reviewed, open access journal covering defense software engineering. Online ISSN 2160-1593. Authors pay no publication fees.
+
+## Journal
+
+- [Home](https://crosstalk.nps.edu/): Journal scope and featured research.
+- [Issue archive](https://crosstalk.nps.edu/issues.html): Full issues are held by the Naval Postgraduate School in Calhoun.
+- [Issue index](https://crosstalk.nps.edu/issues.json): Issue dates, available themes and repository links in JSON.
+- [For authors](https://crosstalk.nps.edu/authors.html): Article formats, submission checklist and editorial contact.
+- [Journal policy](https://crosstalk.nps.edu/CrossTalk_Policy.pdf): Authorship, peer review and submission policies.
+- [Editorial team](https://crosstalk.nps.edu/editors.html): Editors and affiliations.
+
+## Selected research
+
+Use printed page numbers for citations. The NPS PDF includes an additional cover sheet.
+
+- [Continuous Development Pipeline Performance Metrics Analysis](https://crosstalk.nps.edu/pipeline-performance.html): Brandon J. Baker, February 2022, pp. 31–42.
+- [Understanding and Securing the Software Supply Chain](https://crosstalk.nps.edu/software-supply-chain.html): Alexander Wright, August 2021, pp. 24–31.
+- [Principles of Software Testing](https://crosstalk.nps.edu/software-testing.html): Theresa Lynn Sanderfer Brown, July–August 2017, pp. 13–16.

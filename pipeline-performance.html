@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Continuous Development Pipeline Performance Metrics Analysis | CrossTalk</title>
+  <meta name="description" content="How did a continuous development pipeline affect release frequency and rework costs for a U.S. Air Force software team?">
+  <meta name="theme-color" content="#102a4b">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="CrossTalk">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Continuous Development Pipeline Performance Metrics Analysis | CrossTalk">
+  <meta property="og:description" content="How did a continuous development pipeline affect release frequency and rework costs for a U.S. Air Force software team?">
+  <meta property="og:url" content="https://crosstalk.nps.edu/pipeline-performance.html">
+  <meta property="og:image" content="https://crosstalk.nps.edu/CrossTalkLogo.png">
+  <meta property="og:image:alt" content="CrossTalk: The Journal of Defense Software Engineering">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="citation_title" content="Continuous Development Pipeline Performance Metrics Analysis">
+  <meta name="citation_author" content="Baker, Brandon J.">
+  <meta name="citation_publication_date" content="2022/02">
+  <meta name="citation_journal_title" content="CrossTalk: The Journal of Defense Software Engineering">
+  <meta name="citation_issn" content="2160-1593">
+  <meta name="citation_firstpage" content="31">
+  <meta name="citation_lastpage" content="42">
+  <link rel="canonical" href="https://crosstalk.nps.edu/pipeline-performance.html">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://crosstalk.nps.edu/#site",
+      "name": "CrossTalk",
+      "url": "https://crosstalk.nps.edu/",
+      "about": {
+        "@id": "https://crosstalk.nps.edu/#journal"
+      }
+    },
+    {
+      "@type": "Periodical",
+      "@id": "https://crosstalk.nps.edu/#journal",
+      "name": "CrossTalk: The Journal of Defense Software Engineering",
+      "alternateName": "CrossTalk",
+      "issn": "2160-1593",
+      "url": "https://crosstalk.nps.edu/",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "sameAs": "https://calhoun.nps.edu/entities/series/fcb7e5ae-3429-46a2-b3b0-c7865552f1fe"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://crosstalk.nps.edu/pipeline-performance.html#page",
+      "url": "https://crosstalk.nps.edu/pipeline-performance.html",
+      "name": "Continuous Development Pipeline Performance Metrics Analysis | CrossTalk",
+      "description": "How did a continuous development pipeline affect release frequency and rework costs for a U.S. Air Force software team?",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://crosstalk.nps.edu/#site"
+      },
+      "about": {
+        "@id": "https://crosstalk.nps.edu/#journal"
+      },
+      "mainEntity": {
+        "@id": "https://crosstalk.nps.edu/pipeline-performance.html#article"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://crosstalk.nps.edu/pipeline-performance.html#article",
+      "mainEntityOfPage": {
+        "@id": "https://crosstalk.nps.edu/pipeline-performance.html#page"
+      },
+      "url": "https://crosstalk.nps.edu/pipeline-performance.html",
+      "name": "Continuous Development Pipeline Performance Metrics Analysis",
+      "headline": "Continuous Development Pipeline Performance Metrics Analysis",
+      "author": {
+        "@type": "Person",
+        "name": "Brandon J. Baker"
+      },
+      "datePublished": "2022-02",
+      "description": "Brandon J. Baker compares two periods in the life of a web application used by the U.S. Air Force. The development team adopted a continuous development pipeline to deliver requested features to deployed personnel more often.",
+      "pageStart": 31,
+      "pageEnd": 42,
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "isPartOf": {
+        "@type": "PublicationIssue",
+        "name": "CrossTalk, February 2022",
+        "datePublished": "2022-02",
+        "url": "https://calhoun.nps.edu/handle/10945/75130",
+        "isPartOf": {
+          "@id": "https://crosstalk.nps.edu/#journal"
+        }
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body id="about">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="index.html" aria-label="CrossTalk home"><img src="favicon.svg" width="32" height="32" alt="">CrossTalk</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="issues.html">Issues</a>
+        <a href="authors.html">For Authors</a>
+        <a href="editors.html">Editors</a>
+      </nav>
+      <a class="button contact" href="mailto:CrossTalk@nps.edu">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+        <span>Contact</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="wrap section paper">
+      <p class="trail"><a href="issues.html">Issue archive</a> / <a href="https://calhoun.nps.edu/handle/10945/75130">February 2022</a></p>
+      <div class="guide">
+        <div>
+          <p class="eyebrow">DevSecOps</p>
+          <h1>Continuous Development Pipeline Performance Metrics Analysis</h1>
+          <p class="byline">Brandon J. Baker</p>
+          <p><cite>CrossTalk</cite> · <time datetime="2022-02">February 2022</time> · pp. 31–42</p>
+          <h2>Research summary</h2>
+          <p>Brandon J. Baker compares two periods in the life of a web application used by the U.S. Air Force. The development team adopted a continuous development pipeline to deliver requested features to deployed personnel more often.</p>
+          <p>The team went from one release in 18 months to 39 releases over the same length of time. Estimated monthly rework costs also fell. Baker shows how the estimate varies with the definition of rework and considers how customer satisfaction can help teams interpret delivery metrics.</p>
+          <p>The study follows a single program. Its results give other teams a concrete example of how to compare their own delivery data before and after a change in process.</p>
+        </div>
+        <aside>
+          <h2>Read the article</h2>
+          <p>The NPS archive adds a cover sheet. The article begins on printed page 31, page 32 in the full issue PDF.</p>
+          <a class="button primary" href="https://calhoun.nps.edu/server/api/core/bitstreams/f3ae8ef0-4269-4657-928c-0da1804b2220/content#page=32">Download issue PDF ↓</a>
+          <a href="https://calhoun.nps.edu/handle/10945/75130">View the issue at NPS ↗</a>
+        </aside>
+      </div>
+      <section id="citation">
+        <h2>Cite this article</h2>
+        <p>Baker, Brandon J. “Continuous Development Pipeline Performance Metrics Analysis.” <cite>CrossTalk: The Journal of Defense Software Engineering</cite>, February 2022, pp. 31–42. <a href="https://calhoun.nps.edu/handle/10945/75130">https://calhoun.nps.edu/handle/10945/75130</a></p>
+        <a class="more" href="pipeline-performance.bib" download>Download BibTeX ↓</a>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div><strong>CrossTalk</strong><p>The Journal of Defense Software Engineering</p><p>Online ISSN 2160-1593</p></div>
+      <div class="footer-links">
+        <a href="issues.html">Issue archive</a>
+        <a href="CrossTalk_Policy.pdf">Journal policies (PDF)</a>
+        <a href="mailto:CrossTalk@nps.edu">CrossTalk@nps.edu</a>
+      </div>
+      <a href="#about">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
