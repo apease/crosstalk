@@ -64,7 +64,7 @@ def check_article(name, page, article):
     downloads = [unquote(url.split(",", 1)[1]) for url in page.links if url.startswith("data:")]
     assert any("TY  - JOUR" in data and "TI  - " + article["headline"] in data for data in downloads), name
     if name.startswith("articles/"):
-        for author in article["author"]:
+        for author in article.get("author", []):
             assert escape(author["name"]) in page.html.split("</head>")[1], name
         start = article["pageStart"]
         assert start == int(meta["citation_firstpage"]), name
@@ -113,15 +113,35 @@ def check():
     body = pages["issues.html"].html.split("<!-- issues -->")[1].split("<!-- end issues -->")[0]
     assert body.strip() == "\n".join(render(records)).strip()
     from build_library import prepare
-    _, articles = prepare()
+    archive, articles = prepare()
+    assert len({a["path"] for a in articles}) == len(articles)
+    for issue in archive:
+        assert issue["articles"], issue["key"]
+        if "original" in issue:
+            assert [a["source"] for a in issue["articles"]] == [
+                a["code"] for a in issue["original"]["articles"]], issue["key"]
+            for a in issue["articles"]:
+                assert issue["pdfurl"] + "#page=" + str(a["pdf"]) in pages[issue["path"]].links
+        starts = [a["start"] for a in issue["articles"]]
+        assert min(starts) >= 1 and starts == sorted(starts), issue["key"]
+        for a in issue["articles"]:
+            assert "../" + a["path"] in pages[issue["path"]].links, issue["key"]
     for a in articles:
         path, issue = a["path"], a["issue"]
         assert path in pages["research.html"].links, path
         assert "../" + path in pages[issue["path"]].links, path
-        assert issue["pdfurl"] + "#page=" + str(a["pdf"]) in pages[path].links, path
+        if a["pdf"] is None:
+            assert a.get("id") and a["contentsPage"] >= 1, path
+            assert "Contents listing only" in pages[path].html, path
+            assert "Download issue PDF" not in pages[path].html, path
+        if not a["authors"]:
+            assert "citation_author" not in pages[path].meta, path
+            assert "No byline indexed" in pages[path].html, path
+        target = a["pdf"] or a["contentsPage"]
+        assert target > 0 and issue["pdfurl"] + "#page=" + str(target) in pages[path].links, path
         for slug in a["topics"]:
             assert "../" + path in pages[f"topics/{slug}.html"].links, path
-    print(f"Checked {len(pages)} pages and {len(issues)} issues.")
+    print(f"Checked {len(pages)} pages, {len(articles)} articles and {len(issues)} issues.")
 
 
 if __name__ == "__main__":

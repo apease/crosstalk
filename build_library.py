@@ -16,7 +16,7 @@ FEATURED = {"75130-32": "pipeline-performance", "75131-25": "software-supply-cha
 # Prefer title matches. Only repeated terms from the article opening are used
 # for additional subject assignments.
 TOPICS = {
-    "ai": ("Artificial intelligence & machine learning", "Intelligent systems, neural networks and data-driven methods.", r"artificial intelligence|machine learning|deep learning|neural network|expert systems?|intelligent systems?|AI|ML|data science|genetic algorithms?"),
+    "ai": ("Artificial intelligence & machine learning", "Intelligent systems, neural networks and data-driven methods.", r"artificial intelligence|machine learning|machine intelligence|reinforcement learning|knowledge.based systems?|deep learning|neural network|expert systems?|intelligent systems?|AI|ML|data science|genetic algorithms?"),
     "cybersecurity": ("Cybersecurity", "Software assurance, supply chain risk and information protection.", r"cyber\w*|secur\w*|attack\w*|information assurance|software assurance|vulnerab\w*|cryptograph\w*|survivability"),
     "devsecops": ("DevSecOps & Agile", "Agile teams, delivery pipelines and continuous integration.", r"devops|devsecops|agile|scrum|continuous (?:development|delivery|integration)|pipeline\w*|extreme programming"),
     "testing": ("Software testing", "Test design, verification, validation and defect detection.", r"test\w*|verification|validation|defects?|IV&V|inspection\w*|debugging"),
@@ -71,14 +71,28 @@ def prepare():
             iso += f"-{list(calendar.month_name).index(month):02}"
         issue["iso"] = iso
         issues.append(issue)
+        if "duplicateOf" in issue:
+            continue
         for a in issue["articles"]:
-            code = f'{key}-{a["pdf"]}'
+            # A scan can contain several items on one page, or only a contents entry.
+            code = f'{key}-{a.get("id", a["pdf"])}'
             path = FEATURED.get(code, f"articles/{code}") + ".html"
             a.update(code=code, path=path, topics=subjects(a), issue=issue)
             words = re.findall(r"[\w]+", a["title"].lower())
             a["terms"] = {w for w in words if len(w) > 3} - {
                 "software", "using", "engineering", "with", "from", "that", "what", "into"}
             articles.append(a)
+    # An archival duplicate is another way to read the same articles.
+    by_key = {i["key"]: i for i in issues}
+    for i in issues:
+        if "duplicateOf" in i:
+            original = by_key[i["duplicateOf"]]
+            originals = {a["code"]: a for a in original["articles"]}
+            for record in i["articles"]:
+                source = originals[record["source"]]
+                record.update(path=source["path"], issue=i, title=source["title"],
+                              authors=source["authors"], start=source["start"])
+            i["original"] = original
     return issues, articles
 
 
@@ -136,9 +150,21 @@ def pages(a):
     return f'pp. {a["start"]}–{a["end"]}' if "end" in a else f'p. {a["start"]}'
 
 
+def organization(name):
+    return name.startswith(("Defense ", "Defense-", "Software Technology", "Office of the ", "Ada Resource")) or name in {
+        "DISA", "Staff", "AdaIC Staff"
+    }
+
+
+def byline(a):
+    if not a["authors"]:
+        return "No byline indexed"
+    return join_names(a["authors"], "and") + (" et al." if a.get("etAl") else "")
+
+
 def name_forms(name):
     """Return display forms for the citation styles and reference managers."""
-    if name.startswith(("Defense ", "Defense-", "Software Technology")):
+    if organization(name) or " " not in name:
         return name, name, name, "{" + name + "}"
     parts = name.split()
     suffix = parts.pop() if parts[-1] in ("Jr", "Jr.", "Sr.", "II", "III", "IV") else ""
@@ -160,8 +186,11 @@ def join_names(names, conjunction):
 
 def citation(a):
     i = a["issue"]
-    full, apa, ieee, bibnames = zip(*(name_forms(author) for author in a["authors"]))
-    chicago = [full[0], *a["authors"][1:]]
+    full = apa = ieee = bibnames = ()
+    chicago = []
+    if a["authors"]:
+        full, apa, ieee, bibnames = zip(*(name_forms(author) for author in a["authors"]))
+        chicago = [full[0], *a["authors"][1:]]
     title, date, year = a["title"], i["date"], i["year"]
     vol, num = i.get("volume"), i.get("number")
     loc = pages(a)
@@ -177,6 +206,16 @@ def citation(a):
         "IEEE": f"{join_names(ieee, 'and')}, “{title},” {JOURNAL}, {ie_vol}{loc}, {date}. [Online]. Available: {url}",
         "Chicago": f"{join_names(chicago, 'and')}. “{title}{period}” {JOURNAL}{ch_vol} ({date}): {span}. {url}",
     }
+    if not full:
+        citations = {
+            "APA": f"{title}{period} ({year}). {JOURNAL}{apa_vol}, {span}. {url}",
+            "IEEE": f"“{title},” {JOURNAL}, {ie_vol}{loc}, {date}. [Online]. Available: {url}",
+            "Chicago": f"“{title}{period}” {JOURNAL}{ch_vol} ({date}): {span}. {url}",
+        }
+    elif a.get("etAl"):
+        for style, name in zip(citations, (apa[0], ieee[0], full[0])):
+            citations[style] = citations[style].replace(name, name + " et al.", 1).replace("et al..", "et al.")
+        bibnames = (*bibnames, "others")
     fields = {"author": " and ".join(bibnames), "title": "{" + title + "}", "journal": JOURNAL,
               "year": year, "volume": vol, "number": num, "pages": span.replace("–", "--"), "url": url}
     bib = "@article{CrossTalk" + a["code"] + ",\n"
@@ -188,6 +227,8 @@ def citation(a):
     ris = [("TY", "JOUR"), ("TI", title), *(("AU", author) for author in full), ("JO", JOURNAL),
            ("PY", year), ("DA", i["iso"].replace("-", "/")), ("VL", vol), ("IS", num),
            ("SP", a["start"]), ("EP", a.get("end")), ("UR", url)]
+    if a.get("etAl"):
+        ris.append(("N1", "Additional authors are credited as et al. in the source."))
     ris = "".join(f"{k}  - {v}\r\n" for k, v in ris if v) + "ER  - \r\n"
     downloads = ""
     for ext, data, label in [("bib", bib, "BibTeX"), ("ris", ris, "RIS")]:
@@ -199,6 +240,8 @@ def citation(a):
     formats = "\n".join(f'<p data-style="{style}"><strong>{style}</strong> <span>{esc(text)}</span></p>'
                         for style, text in citations.items())
     note = "" if "end" in a else '<p class="locator">Only the starting page is indexed. Check the PDF for the full range.</p>'
+    if a["pdf"] is None:
+        note = '<p class="locator">The starting page comes from the printed contents list.</p>'
     return f"""<section id="citation">
         <h2>Cite this article</h2>
         <div class="formats" hidden></div>
@@ -231,7 +274,7 @@ def article_page(a, groups):
     url = BASE + a["path"]
     node = {"@type": "ScholarlyArticle", "@id": url + "#article", "url": url, "headline": a["title"],
             "datePublished": i["iso"], "pageStart": a["start"],
-            "author": [{"@type": "Person", "name": name} for name in a["authors"]],
+            "author": [{"@type": "Organization" if organization(name) else "Person", "name": name} for name in a["authors"]],
             "isPartOf": {"@type": "PublicationIssue", "url": BASE + i["path"], "name": i["date"]},
             "keywords": [TOPICS[t][0] for t in a["topics"]] + a.get("keywords", [])}
     properties = [("title", a["title"]), *(("author", name_forms(n)[0]) for n in a["authors"]),
@@ -242,27 +285,41 @@ def article_page(a, groups):
         node["pageEnd"] = a["end"]
         properties.append(("lastpage", a["end"]))
     meta = "\n  ".join(f'<meta name="citation_{k}" content="{esc(str(v))}">' for k, v in properties if v)
-    byline = join_names(a["authors"], "and")
-    description = f'{a["title"]} by {byline}. CrossTalk, {i["date"]}, {pages(a)}. Read the issue and export a citation.'
+    if not a["authors"]:
+        del node["author"]
+    credit = " by " + byline(a) if a["authors"] else ""
+    description = f'{a["title"]}{credit}. CrossTalk, {i["date"]}, {pages(a)}. Read the issue and export a citation.'
     summary = ""
     if a.get("summary"):
         summary = f'<h2>Research summary</h2><p>{esc(a["summary"])}</p>'
         node["description"] = a["summary"]
     details = " · ".join(filter(None, (i["date"], volume(i), pages(a))))
+    if a["pdf"] is None:
+        description = description.replace("Read the issue and export a citation.", "Contents listing and citation only.")
+        target = a["contentsPage"]
+        read_heading = "Contents listing only"
+        location = (f'The contents list this article on printed page {a["start"]}. '
+                    'Its opening page is missing from the NPS scan.')
+        action = "View contents in PDF ↓"
+    else:
+        target = a["pdf"]
+        read_heading = "Read the article"
+        location = f'Starts on printed page {a["start"]}, page {target} in the NPS issue PDF.'
+        action = "Download issue PDF ↓"
     body = f"""<article class="wrap section paper">
       <p class="trail"><a href="../issues.html">Issue archive</a> / <a href="../{i['path']}">{i['date']}</a></p>
       <div class="guide">
         <div>
           <p class="eyebrow">CrossTalk</p>
           <h1>{esc(a['title'])}</h1>
-          <p class="byline">{esc(byline)}</p>
+          <p class="byline">{esc(byline(a))}</p>
           <p>{details}</p>
           {summary}
         </div>
         <aside>
-          <h2>Read the article</h2>
-          <p>Starts on printed page {a['start']}, page {a['pdf']} in the NPS issue PDF.</p>
-          <a class="button primary" href="{i['pdfurl']}#page={a['pdf']}">Download issue PDF ↓</a>
+          <h2>{read_heading}</h2>
+          <p>{location}</p>
+          <a class="button primary" href="{i['pdfurl']}#page={target}">{action}</a>
           <a href="../{i['path']}">Explore this issue →</a>
         </aside>
       </div>
@@ -285,8 +342,13 @@ def listing(a, root, in_issue=False, searchable=False):
                           [TOPICS[t][0] for t in a["topics"]])
         attrs = f' data-year="{i["year"]}" data-topics="{" ".join(a["topics"])}" data-terms="{esc(search)}"'
     label = pages(a) if in_issue else f'{i["date"]} · {pages(a)}'
+    if "source" in a:
+        target = f'{i["pdfurl"]}#page={a["pdf"]}'
+        label += f' · <a class="scan" href="{target}">PDF p. {a["pdf"]} ↓</a>'
+    if a["pdf"] is None:
+        label += " · Contents only"
     return (f'<li{attrs}><div><a href="{root}{a["path"]}">{esc(a["title"])}</a>'
-            f'<span>{esc(join_names(a["authors"], "and"))}</span></div><small>{label}</small></li>')
+            f'<span>{esc(byline(a))}</span></div><small>{label}</small></li>')
 
 
 def issue_page(i, newer, older):
@@ -297,10 +359,17 @@ def issue_page(i, newer, older):
     label = " · ".join(filter(None, ("CrossTalk", i["date"] if i["theme"] else "", volume(i))))
     description = f'CrossTalk, {i["date"]}. {i["theme"]} Browse the issue and read the original publication at NPS.'
     pdf = f'<a class="button primary" href="{i["pdfurl"]}">Download issue PDF ↓</a>' if "pdfurl" in i else ""
-    contents = ""
+    warning = esc(i.get("note", "For all articles and departments, see the original issue."))
+    if "original" in i:
+        description = f'CrossTalk, {i["date"]}. {warning}'
+        source = i["original"]
+        warning += f' See the <a href="../{source["path"]}">{source["date"]} issue</a> for citations.'
+    if i.get("coverOnly"):
+        pdf = pdf.replace("Download issue PDF", "Download cover PDF")
+        description = f'CrossTalk, {i["date"]}. {warning}'
     if articles:
         rows = "\n".join(listing(a, "../", True) for a in articles)
-        contents = f'<h2>Indexed articles</h2><p>For all articles and departments, see the original issue.</p><ul class="records">{rows}</ul>'
+        contents = f'<h2>Indexed articles</h2><p>{warning}</p><ul class="records">{rows}</ul>'
     else:
         contents = '<p class="note">This issue has not been indexed by article yet. Browse the original issue for its full contents.</p>'
     body = f"""<section class="wrap section inner">
@@ -356,14 +425,15 @@ def collections(issues, articles, groups):
     years = "".join(f'<option>{year}</option>' for year in sorted({i["year"] for i in issues}, reverse=True))
     rows = []
     for i in issues:
-        rows.extend(listing(a, "", searchable=True) for a in i["articles"])
+        if "original" not in i:
+            rows.extend(listing(a, "", searchable=True) for a in i["articles"])
         rows.append(f'<li data-year="{i["year"]}" data-issue><div><a href="{i["path"]}">'
                     f'CrossTalk · {i["date"]}</a><span>{esc(i["theme"])}</span></div><small>Full issue</small></li>')
     results = "\n".join(rows)
     body = f"""<section class="wrap section inner">
       <p class="eyebrow">CrossTalk</p>
       <h1>Search the journal</h1>
-      <p>{len(articles):,} indexed articles and {len(issues)} issues. Some historical issues are only indexed by date and theme.</p>
+      <p>{len(articles):,} indexed articles and {len(issues)} issues. The index includes historical newsletters. Some articles are listed only in the printed contents.</p>
       <form id="filters" role="search" hidden>
         <div class="finder"><input aria-label="Search by title, author or keyword" type="search" name="q" placeholder="Title, author or keyword"><button class="button primary">Search</button></div>
         <div class="quick-links">

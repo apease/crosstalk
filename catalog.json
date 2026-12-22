@@ -11647,7 +11647,73 @@
     "file": "d3e2f1d3-8752-4c58-995e-0ffcfa61c8aa",
     "volume": 13,
     "number": 4,
-    "articles": []
+    "articles": [
+      {
+        "title": "Future Trends, Implications in Cost Estimation Models",
+        "authors": [
+          "Barry W. Boehm",
+          "Chris Abts",
+          "Jongmoon Baik",
+          "A. Winsor Brown",
+          "Sunita Chulani",
+          "Brad Clark",
+          "Ellis Horowitz",
+          "Ray Madachy",
+          "Don Reifer",
+          "Bert Steece"
+        ],
+        "start": 4,
+        "pdf": 5,
+        "end": 8
+      },
+      {
+        "title": "Software Estimation: Challenges and Research",
+        "authors": [
+          "Richard D. Stutzke"
+        ],
+        "start": 9,
+        "pdf": 10,
+        "end": 12
+      },
+      {
+        "title": "Does Calibration Improve Predictive Accuracy?",
+        "authors": [
+          "Daniel V. Ferens",
+          "David S. Christensen"
+        ],
+        "start": 14,
+        "pdf": 15,
+        "end": 17
+      },
+      {
+        "title": "Reducing Bias in Software Project Estimates",
+        "authors": [
+          "David Peeters",
+          "George Dewey"
+        ],
+        "start": 20,
+        "pdf": 21,
+        "end": 24
+      },
+      {
+        "title": "Case Study: Automated Materiel Tracking System",
+        "authors": [
+          "Jim Restel"
+        ],
+        "start": 25,
+        "pdf": 26,
+        "end": 27
+      },
+      {
+        "title": "Requirements Management as a Matter of Communication",
+        "authors": [
+          "Ingmar Ögren"
+        ],
+        "start": 28,
+        "pdf": 29,
+        "end": 30
+      }
+    ]
   },
   "75279": {
     "file": "c33c183a-eadc-47b1-9e86-fffcd4f7805b",
@@ -13715,109 +13781,1343 @@
     "file": "22585239-55f9-4e31-861a-9a68b818f478",
     "volume": 10,
     "number": 12,
-    "articles": []
+    "articles": [
+      {
+        "title": "Policy Letter: Year 2000 Problem",
+        "authors": [
+          "Ronald R. Fogleman",
+          "Sheila E. Widnall"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Why Programming Languages Matter",
+        "authors": [
+          "John A. Hamilton Jr."
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "An Introduction to the Public Ada Library",
+        "authors": [
+          "Richard Conn"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Interoperation of Ada and Java in Distributed Systems Using ADEPT",
+        "authors": [
+          "Anthony Gargaro",
+          "Gary Smith",
+          "Ronald J. Theriault",
+          "Richard A. Volz",
+          "Raymond Waldrop"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Visualization and Measurement of Source Code",
+        "authors": [
+          "James H. Cross II",
+          "Kai H. Chang",
+          "T. Dean Hendrix",
+          "Richard O. Chapman",
+          "Patricia A. McQuaid"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "The Human Element in Technology Adoption",
+        "authors": [
+          "Charles R. Myers Jr."
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "SEI Monographs on Use of Commercial Software in Government Systems",
+        "authors": [
+          "David J. Carney"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Bought Any Good Shelfware Lately?",
+        "authors": [
+          "Lori Pajerek"
+        ],
+        "start": 26,
+        "pdf": 27
+      },
+      {
+        "title": "Metrics: Problem Solved?",
+        "authors": [
+          "David R. Pitts"
+        ],
+        "start": 28,
+        "pdf": 29
+      },
+      {
+        "title": "The Secret Life of Ada Lovelace",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 34
+      }
+    ]
   },
   "75308": {
     "file": "6d04be88-420f-43bf-a586-d868aeb607b9",
     "volume": 10,
     "number": 11,
-    "articles": []
+    "articles": [
+      {
+        "title": "Open Architectures for Diverse Missions: Opening Windows for the Department of Defense",
+        "authors": [
+          "Joanne P. Arnette",
+          "J. A. Hamilton Jr."
+        ],
+        "start": 3,
+        "pdf": 31
+      },
+      {
+        "title": "Best Practices for Open System Challenges",
+        "authors": [
+          "P. A. Dargan"
+        ],
+        "start": 8,
+        "pdf": 26
+      },
+      {
+        "title": "A Component-Based Construction Framework for DoD Software Systems Development",
+        "authors": [
+          "Anthony Lattanze"
+        ],
+        "start": 14,
+        "pdf": 20
+      },
+      {
+        "title": "Practices of an SEI CMM Level 5 SEPG",
+        "authors": [
+          "Gary B. Wigle",
+          "George Yamamura"
+        ],
+        "start": 19,
+        "pdf": 15
+      },
+      {
+        "title": "Developing Real-Time Distributed Systems with Executable Object-Oriented Models",
+        "authors": [
+          "Steve Courtney",
+          "John Laws"
+        ],
+        "start": 23,
+        "pdf": 11
+      },
+      {
+        "title": "Software Configuration Management: Don’t Buy a Tool First",
+        "authors": [
+          "Ronald A. Starbuck"
+        ],
+        "start": 28,
+        "pdf": 6
+      },
+      {
+        "title": "Be All That You Can Fake",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ],
+    "note": "Most pages in this scan are in reverse order. The links follow the printed contents."
   },
   "75309": {
     "file": "2d76f9a4-bf77-4ffc-90df-e8adc7f48f93",
     "volume": 10,
     "number": 10,
-    "articles": []
+    "articles": [
+      {
+        "title": "Question-and-Answer General Session Continuation with the Ninth Annual Software Technology Conference Co-Sponsors",
+        "authors": [
+          "William J. Donahue",
+          "Otto J. Guenther",
+          "Marvin Langston",
+          "David A. Richwine",
+          "David J. Kelley"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Why Are We Finding Errors in OPEVAL?",
+        "authors": [
+          "John Zuzich"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Planning Efficient Software Tests",
+        "authors": [
+          "Madhav S. Phadke"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Data Aging for Testing the Year 2000 Solution",
+        "authors": [
+          "Lester C. Holmes"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "Dealing with Dates: Solutions for the Year 2000",
+        "authors": [
+          "Robert A. Martin"
+        ],
+        "start": 18,
+        "pdf": 19
+      },
+      {
+        "title": "A Level 5 Organization Looks at the Personal Software Process",
+        "authors": [
+          "Steven P. Kness",
+          "Mark S. Satake"
+        ],
+        "start": 26,
+        "pdf": 27
+      },
+      {
+        "title": "Really Bad Testing Advice",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75310": {
     "file": "3e6185fb-f57e-47a9-b4e1-a92ac67f6659",
     "volume": 10,
     "number": 9,
-    "articles": []
+    "articles": [
+      {
+        "title": "The Cohen Act of 1996: The Promise and The Challenge",
+        "authors": [
+          "Susan Tinch Johnson"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "SEI CMM Level 5: A Practitioner’s Perspective",
+        "authors": [
+          "Kimsey M. Fowler Jr."
+        ],
+        "start": 10,
+        "pdf": 9
+      },
+      {
+        "title": "Outsourcing Information Technology: Cautionary Tales for the Gung-Ho Program Manager",
+        "authors": [
+          "J. Michael Brower"
+        ],
+        "start": 14,
+        "pdf": 13
+      },
+      {
+        "title": "The Frameworks Quagmire",
+        "authors": [
+          "Sarah A. Sheard"
+        ],
+        "start": 17,
+        "pdf": 16
+      },
+      {
+        "title": "A Software Factory for the Year 2001",
+        "authors": [
+          "Jack Cooper",
+          "S. Wayne Sherer"
+        ],
+        "start": 23,
+        "pdf": 22
+      },
+      {
+        "title": "Evolution of a Software Engineering Factory",
+        "authors": [
+          "Debbie Robeson",
+          "Scott Davidson",
+          "Lennis Bearden"
+        ],
+        "start": 27,
+        "pdf": 26
+      },
+      {
+        "title": "Out of the Mouths of Babes",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 30
+      }
+    ]
   },
   "75311": {
     "file": "172a0b18-833c-4fc8-b7d7-81b0df4e5a28",
     "volume": 10,
     "number": 8,
-    "articles": []
+    "articles": [
+      {
+        "title": "SEI CMM Level 5: For the Right Reasons",
+        "authors": [
+          "George Yamamura",
+          "Gary B. Wigle"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Assessing Past Performance: When Is It Useful, When Is It Not?",
+        "authors": [
+          "Ronald W. Morrison"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Software Inspections: How to Diagnose Problems and Improve the Odds of Organizational Acceptance",
+        "authors": [
+          "Earl Lee"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Let’s Just Be Mature about Security! Using a CMM for Security Engineering",
+        "authors": [
+          "Karen Ferraiolo",
+          "Victoria Thompson"
+        ],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "A Software Product Maturity Model",
+        "authors": [
+          "John Nastro"
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "Some Thoughts on Software Product Assessments",
+        "authors": [
+          "Watts S. Humphrey"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Coding Cowboys and Software Processes",
+        "authors": [
+          "Warren Keuffel"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "The Process King vs. the Cowboys",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75312": {
     "file": "6817d8f9-a9ab-41bd-a696-1d496e0a0a6c",
     "volume": 10,
     "number": 7,
-    "articles": []
+    "articles": [
+      {
+        "title": "Information Dominance Through Software Technology",
+        "authors": [
+          "William J. Donahue"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Joint Service Information Superiority",
+        "authors": [
+          "Tracy Stauder"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "U.S. Software Lifecycle Process Standards",
+        "authors": [
+          "Perry R. DeWeese",
+          "James W. Moore",
+          "Dennis Rilling"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Metric-Based Scheduling and Management",
+        "authors": [
+          "Randy Mathis"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Measurements to Manage Software Maintenance",
+        "authors": [
+          "George E. Stark"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Reuse Metrics Deserve a Warning Label: The Pitfalls of Measuring Software Reuse",
+        "authors": [
+          "Jeffrey S. Poulin"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "Software Acquisition for the ’90s: One Big Dilemma",
+        "authors": [
+          "David S. Maibor"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Not Change for Change’s Sake",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75313": {
     "file": "e3c772e7-9a92-48de-9bdb-c6a4878e5a13",
     "volume": 10,
     "number": 6,
-    "articles": []
+    "articles": [
+      {
+        "title": "Policy Letter: Use of the Ada Programming Language",
+        "authors": [
+          "Emmett Paige Jr."
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Object-Oriented Specification Documentation: Building Requirement Specifications from OO Models",
+        "authors": [
+          "Mark Doernhoefer"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Information Dominance Through Software Technology",
+        "authors": [
+          "Helmut Hellwig"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Why Ada Is the Right Choice for Object Databases",
+        "authors": [
+          "Michael P. Card"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Incremental Reengineering: A Better Approach to Software Reengineering",
+        "authors": [
+          "Michael R. Olsem"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Requirements-Driven Management: A Planning Language",
+        "authors": [
+          "Tom Gilb"
+        ],
+        "start": 18,
+        "pdf": 19
+      },
+      {
+        "title": "A Cognitive Approach to Reengineering",
+        "authors": [
+          "Joseph M. Scandura"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Testing the Cybergods",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75314": {
     "file": "a1471cb6-418a-4126-af6a-57b43b339d34",
     "volume": 10,
     "number": 5,
-    "articles": []
+    "articles": [
+      {
+        "title": "“My Boss Needs to Hear This” How Management Can Support Software Process Improvement",
+        "authors": [
+          "Eileen Steets Quann"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Process Lessons Learned While Reaching Level 4",
+        "authors": [
+          "Kelley Butler"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Connecting Classified Environments to the Internet",
+        "authors": [
+          "John Mochulski"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "SEEWeb: Providing Web-Based Access to Software Engineering Environment Information",
+        "authors": [
+          "Teri Payton"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Estimating the Cost of Software Reuse",
+        "authors": [
+          "Randall W. Jensen"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "C++ Component Integration Obstacles",
+        "authors": [
+          "Bruce D. Swanson",
+          "John G. McManus"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "The Commandments of COTS: Still in Search of the Promised Land",
+        "authors": [
+          "David J. Carney",
+          "Patricia A. Oberndorf"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Farewell Matthau, Hello Cruise",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75315": {
     "file": "44ec866d-955d-43c6-9ec6-3d578ba5a1a4",
     "volume": 10,
     "number": 4,
-    "articles": []
+    "articles": [
+      {
+        "title": "Software Development Capability Evaluation: An Integrated Systems and Software Approach",
+        "authors": [
+          "Philip Babel"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Risk Management in Practice",
+        "authors": [
+          "Audrey J. Dorofee",
+          "Julie A. Walker",
+          "Ray C. Williams"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Identifying and Managing Risks for Software Process Improvement",
+        "authors": [
+          "Joyce Statz",
+          "Don Oxley",
+          "Patrick O’Toole"
+        ],
+        "start": 13,
+        "pdf": 14
+      },
+      {
+        "title": "DoD Software Acquisition Management Overview",
+        "authors": [
+          "Peter Joodi",
+          "Jeffrey Burklo"
+        ],
+        "start": 19,
+        "pdf": null,
+        "contentsPage": 23,
+        "id": "listed-19"
+      },
+      {
+        "title": "Process-Based Configuration Management: The Way to Go to Avoid Costly Product Recalls",
+        "authors": [
+          "Tani Haque"
+        ],
+        "start": 24,
+        "pdf": 19
+      },
+      {
+        "title": "Software Quality Metrics for Object-Oriented Environments",
+        "authors": [
+          "Linda H. Rosenberg",
+          "Lawrence E. Hyatt"
+        ],
+        "start": 27,
+        "pdf": null,
+        "contentsPage": 23,
+        "id": "listed-27"
+      },
+      {
+        "title": "Evening the Score",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 22
+      }
+    ],
+    "note": "The NPS scan skips printed pages. Items marked “Contents only” have no opening page in the scan."
   },
   "75316": {
     "file": "af0da221-614d-483b-a088-224bfccc624d",
     "volume": 10,
     "number": 3,
-    "articles": []
+    "articles": [
+      {
+        "title": "Beyond the Bolts: Sustaining Air Force Acquisition Reform",
+        "authors": [
+          "Shelby Syckes"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Acquisition Reform and Embedded Computer Systems Software",
+        "authors": [
+          "Robert M. Earnest Jr.",
+          "Phil Babel"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Improving the Software Acquisition Process",
+        "authors": [
+          "Michael R. Nicol"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "The Software Acquisition Capability Maturity Model",
+        "authors": [
+          "Peter A. Kind",
+          "Jack Ferguson"
+        ],
+        "start": 13,
+        "pdf": 14
+      },
+      {
+        "title": "Software Acquisition Management: Maturing Our Processes and Our Work Force",
+        "authors": [
+          "Mark Schaeffer",
+          "Joe Jarzombek",
+          "Jack Ferguson"
+        ],
+        "start": 18,
+        "pdf": 19
+      },
+      {
+        "title": "Software Success and the “Section L” Template",
+        "authors": [
+          "Norm Brown",
+          "Frank McGrath"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "Software Acquisition Support in the Defense Contract Management Command",
+        "authors": [
+          "Kevin E. Holt"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Software Acquisition and Engineering Policy, Information, Education, and Services Web Addresses",
+        "authors": [
+          "Susan Tinch Johnson",
+          "Joe Stanko"
+        ],
+        "start": 29,
+        "pdf": null,
+        "contentsPage": 33,
+        "id": "listed-29"
+      },
+      {
+        "title": "T Minus 57 Days and Counting!",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 32,
+        "pdf": 29
+      },
+      {
+        "title": "Viruses – The Hoax on You",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 35,
+        "pdf": 32
+      }
+    ],
+    "note": "The NPS scan skips printed pages. Items marked “Contents only” have no opening page in the scan."
   },
   "75317": {
     "file": "f0eb02ed-5dc8-4fb6-8204-761645d9cc26",
     "volume": 10,
     "number": 2,
-    "articles": []
+    "articles": [
+      {
+        "title": "An Introduction to CORBA",
+        "authors": [
+          "Thomas J. Mowbray"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Java: Our Cups Runneth Over",
+        "authors": [
+          "Eric Loomis"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Setting Up a Software Inspection Program",
+        "authors": [
+          "Don O’Neill"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Graphical User Interface Portability",
+        "authors": [
+          "Miguel Argollo Jr.",
+          "Carlos José Maria Olguín"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Successful Software Engineering Process Groups",
+        "authors": [
+          "Karen L. Powel"
+        ],
+        "start": 18,
+        "pdf": 19
+      },
+      {
+        "title": "Sources for Information About Software Reuse and Ada",
+        "authors": [
+          "Susan Carlson"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "The Decentralized Computing Dilemma: How DoD Got into It and How We Hope to Deal with It",
+        "authors": [
+          "Anthony Lattanze"
+        ],
+        "start": 26,
+        "pdf": 27
+      },
+      {
+        "title": "E-mail Saves Time, Kidneys",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75318": {
     "file": "fde37bfa-3b0f-4e77-b4bf-845bf6cff4de",
     "volume": 10,
     "number": 1,
-    "articles": []
+    "articles": [
+      {
+        "title": "Software Process Proverbs",
+        "authors": [
+          "Mark C. Paulk"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Midmanagers’ Role in Software Process Improvement",
+        "authors": [
+          "Joe Mattingly",
+          "Rene Abreo"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "A Team Method to Capture Concurrent Engineering Lessons Learned",
+        "authors": [
+          "Paul R. Popick",
+          "Craig L. Smith"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Safety Considerations of Unused Code: Its Causes and Implications",
+        "authors": [
+          "William B. Rieger"
+        ],
+        "start": 18,
+        "pdf": 19
+      },
+      {
+        "title": "Toward a Software Product Assessment: An Attack on the Broader Software Maintenance Problem",
+        "authors": [
+          "Alan B. Salisbury"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "Air Force Software Process Improvement Report",
+        "authors": [
+          "Aaron Coffman",
+          "Kent Thompson"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "The Wired Manager: The Information Middleman Rendered Obsolete",
+        "authors": [
+          "Craig Swenson"
+        ],
+        "start": 28,
+        "pdf": 29
+      },
+      {
+        "title": "Killing Time on Computers",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75319": {
     "file": "54aa8338-c489-4b3b-85fd-3ec7808bfa96",
     "volume": 9,
     "number": 12,
-    "articles": []
+    "articles": [
+      {
+        "title": "Making Software Manageable",
+        "authors": [
+          "Watts S. Humphrey"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Current Status and Activities Regarding the Use of Ada for Air Force Acquisition Efforts",
+        "authors": [
+          "J. C. Coleman"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Web-Based Client/Server: Putting Database Management Systems on the Web",
+        "authors": [
+          "Mark M. LeBaron"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Applying CASE Tools to Security Engineering",
+        "authors": [
+          "Grace L. Hammonds",
+          "Rae Burns",
+          "Yi-Fang Koh",
+          "Randall W. Lichota",
+          "Stephen H. Brackin"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Software Requirements Elicitation: Problems, Tools, and Techniques",
+        "authors": [
+          "Greg Playle",
+          "Charles Schroeder"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "An Evaluation of DSSA-ADAGE Technology",
+        "authors": [
+          "Larry Holmquist",
+          "Will Tracz",
+          "Richard W. Selby"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "A Personal Process to Emulate",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75320": {
     "file": "15aa6bee-cb08-472a-b3ee-7c795a884b12",
     "volume": 9,
     "number": 11,
-    "articles": []
+    "articles": [
+      {
+        "title": "Design of Reusable Software Components: A Success Story",
+        "authors": [
+          "Robert Kirsch",
+          "Susan Millender",
+          "Gregory Wagner"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "The Evolutionary Design of Complex Software Program",
+        "authors": [
+          "Will Tracz"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "What Will You Be Doing Saturday, Jan. 1, 2000?",
+        "authors": [
+          "Ron Spear"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Year 2000 Inspection, Assessment, Correction, and Testing: Part 2: Y2K Problem Adaptive Maintenance",
+        "authors": [
+          "Philip H. Newcomb",
+          "Melvin Scott"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Benefits of Surviving the Year 2000 Problem",
+        "authors": [
+          "Bryce Ragland",
+          "Mike Olsem"
+        ],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "Integrating Cleanroom Software Methods Into an SEI Level 4-5 Program",
+        "authors": [
+          "David P. Kelly",
+          "Robert S. Oshana"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "“Parts Is Parts”: Simple Suggestions on Going From Object-Oriented Analysis to Implementation During an Object-Oriented Development",
+        "authors": [
+          "Ray J. Meyers",
+          "Randy G. Morris"
+        ],
+        "start": 23,
+        "pdf": 24
+      },
+      {
+        "title": "The Capability Im-Maturity Model (CIMM)",
+        "authors": [
+          "Tom Schorsch"
+        ],
+        "start": 27,
+        "pdf": 28
+      },
+      {
+        "title": "The Year 10,000 Problem",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75321": {
     "file": "4ae5fcfc-d097-4ce0-9e8f-143641a9b56e",
     "volume": 9,
     "number": 10,
-    "articles": []
+    "articles": [
+      {
+        "title": "The Air Force Software Perspective",
+        "authors": [
+          "John S. Fairfield"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Data Warehousing Management Review",
+        "authors": [
+          "Peter Joodi"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Year 2000 Inspection, Assessment, Correction, and Testing: Part 1: Year 2000 Problem Awareness",
+        "authors": [
+          "Melvin Scott",
+          "Philip H. Newcomb"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Commonly Asked Questions About Ada: The Standardized Development Language",
+        "authors": [
+          "Robert Mathis"
+        ],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "Process Insights from a Large-Scale Software Inspections Data Analysis",
+        "authors": [
+          "Karen V. Bourgeois"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "Software is the Mission",
+        "authors": [
+          "Scott B. Dufaud",
+          "Lynn Robert Carter"
+        ],
+        "start": 24,
+        "pdf": 25
+      },
+      {
+        "title": "Pop Quiz for Nonregular People",
+        "authors": [
+          "Lorin May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75322": {
     "file": "30f084ad-238e-4d09-a169-35a71e1bb58f",
     "volume": 9,
     "number": 9,
-    "articles": []
+    "articles": [
+      {
+        "title": "Acquisition Reform of Existing Contracts",
+        "authors": [
+          "Ryan Bradley",
+          "Gary Wimberly"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Process Focus Groups: A Force for Change",
+        "authors": [
+          "William M. Duke"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Achieving the Best Possible Configuration Management Solution",
+        "authors": [
+          "Susan A. Dart"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "The Number of Tests Required for Branch Coverage",
+        "authors": [
+          "Antonia Bertolino",
+          "Martina Marré",
+          "Raffaela Mirandola"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Developing a Testing Maturity Model, Part II",
+        "authors": [
+          "Ilene Burnstein",
+          "Taratip Suwannasart",
+          "C. R. Carlson"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "Mapping the Cleanroom Software Engineering Process to the CMM",
+        "authors": [
+          "W. David Ceely"
+        ],
+        "start": 27,
+        "pdf": 28
+      },
+      {
+        "title": "Blood-Free Peer Reviews",
+        "authors": [
+          "Lorin J. May"
+        ],
+        "start": 31,
+        "pdf": 32
+      }
+    ]
   },
   "75323": {
     "file": "ffe4c735-745b-4624-af12-9447d13a156c",
     "volume": 9,
     "number": 8,
-    "articles": []
+    "articles": [
+      {
+        "title": "Memorandum for the Defense Acquisition Community: Update of the DoD 5000 Documents",
+        "authors": [
+          "Staff"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Industrial-Strength Management Strategies",
+        "authors": [
+          "Norm Brown"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "ISO/IEC 12207 Software Lifecycle Processes",
+        "authors": [
+          "Lewis Gray"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Preparing for a CMM Appraisal",
+        "authors": [
+          "Shane Atkinson"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "Developing a Testing Maturity Model: Part I",
+        "authors": [
+          "Ilene Burnstein",
+          "Taratip Suwannasart",
+          "C. R. Carlson"
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "Product-Line Reuse Delivers a System for One-Fifth the Cost in One-Half the Time",
+        "authors": [
+          "Richard L. Randall",
+          "David J. Bristow",
+          "Jesse G. Foster",
+          "Dennis D. Kaip"
+        ],
+        "start": 25,
+        "pdf": 24
+      },
+      {
+        "title": "Book Review: ISO 9001 Interpreted for Software Organizations by Ronald A. Radice",
+        "authors": [
+          "Faye C. Budlong"
+        ],
+        "start": 27,
+        "pdf": 26
+      },
+      {
+        "title": "Software CMM Maturity Levels: Can You See Beyond the Labels?",
+        "authors": [
+          "Kim Caputo"
+        ],
+        "start": 28,
+        "pdf": 27
+      },
+      {
+        "title": "Best Practices and Badminton",
+        "authors": [
+          "Lorin J. May"
+        ],
+        "start": 31,
+        "pdf": 30
+      }
+    ]
   },
   "75324": {
     "file": "95bb75dd-4d31-40b2-ae29-9e905781a626",
     "volume": 9,
     "number": 7,
-    "articles": []
+    "articles": [
+      {
+        "title": "Department of the Army Joint Service Software Perspective",
+        "authors": [
+          "Otto J. Guenther"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Management Impact on Software Cost and Schedule",
+        "authors": [
+          "Randall W. Jensen"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "A Rational Development Process",
+        "authors": [
+          "Philippe Kruchten"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Knowledge-Based Systems and Automated Software Validation and Verification",
+        "authors": [
+          "Greg Playle",
+          "Carol Beckman"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "Ten Lessons Learned from Implementing Integrated Product Teams",
+        "authors": [
+          "Paul R. Popick",
+          "Sarah A. Sheard"
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "Simulation- and Modeling-Driven Software Development",
+        "authors": [
+          "L. Bernstein",
+          "E. H. Burke Jr.",
+          "W. F. Bauer"
+        ],
+        "start": 25,
+        "pdf": 28
+      },
+      {
+        "title": "Quantifying the Debate: Ada vs. C++",
+        "authors": [
+          "Donald J. Reifer"
+        ],
+        "start": 28,
+        "pdf": 31
+      }
+    ]
   },
   "75325": {
     "file": "f1428f22-6790-466c-a8ab-8b13aa525d1d",
@@ -13970,43 +15270,631 @@
     "file": "2c31b072-64e0-4a20-bc69-c7c682980d84",
     "volume": 9,
     "number": 3,
-    "articles": []
+    "articles": [
+      {
+        "title": "Are You Ready for the 21st Century?",
+        "authors": [
+          "Bryce Ragland"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Adopting SCM Technology",
+        "authors": [
+          "Julie Kingsbury"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Adopting MIL-STD-498: The Steppingstone to the U.S. Commercial Standard",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "MIL-STD-498: What’s New and Some Real Lessons Learned",
+        "authors": [
+          "Paul A. Szulewski",
+          "David S. Maibor"
+        ],
+        "start": 13,
+        "pdf": 14
+      },
+      {
+        "title": "An Ada for the Rest of Us",
+        "authors": [
+          "Richard Riehle"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "Core: A Product Line Success Story",
+        "authors": [
+          "Tim Bardo",
+          "Dave Elliott",
+          "Tony Krysak",
+          "Mike Morgan",
+          "Rebecca Shuey",
+          "Will Tracz"
+        ],
+        "start": 24,
+        "pdf": 25
+      },
+      {
+        "title": "More Software Document Evaluation Guidelines",
+        "authors": [
+          "Faye Budlong"
+        ],
+        "start": 28,
+        "pdf": 29
+      },
+      {
+        "title": "STC ’96 from the Management Perspective",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "Software Technology Evaluation and Adoption Services",
+        "authors": [
+          "Randy Wright"
+        ],
+        "start": 30,
+        "pdf": 31
+      },
+      {
+        "title": "A Baby Boomer Turns 50",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75329": {
     "file": "5be8212d-bcec-47e4-8d1f-3f57d8e45dad",
     "volume": 9,
     "number": 2,
-    "articles": []
+    "articles": [
+      {
+        "title": "National Software Data and Information Repository",
+        "authors": [
+          "David Card",
+          "Scott Hissam",
+          "Renee T. Rosemeier"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Can Your Process Benefit From Workflow Products?",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "MIL-STD-498 and the CMM: The Mapping",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Department of Defense BPR Tools",
+        "authors": [
+          "Michael S. Yoemans"
+        ],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "A Software Engineering Perspective on Distributed Simulation",
+        "authors": [
+          "John A. Hamilton Jr.",
+          "David A. Cook",
+          "Udo W. Pooch"
+        ],
+        "start": 13,
+        "pdf": 14
+      },
+      {
+        "title": "The Software Architecture of the Army SBIS Program",
+        "authors": [
+          "Jeffrey S. Poulin"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "Reinforcement Learning: An Alternative Approach to Machine Intelligence",
+        "authors": [
+          "Leemon C. Baird III",
+          "Mance E. Harmon",
+          "A. Harry Klopf"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "It’s Time to Register for STC ’96!",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Defining Software Process Improvement",
+        "authors": [
+          "David J. Szymanski",
+          "Thomas D. Neff"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "Unfinished Business",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75330": {
     "file": "c4e4eb06-62c7-4a65-a109-4904f758cd90",
     "volume": 9,
     "number": 1,
-    "articles": []
+    "articles": [
+      {
+        "title": "Software Development for the Boeing 777",
+        "authors": [
+          "Ron J. Pehrson"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Software Configuration Management Tools: Getting Bigger, Better, and Bolder",
+        "authors": [
+          "Vicky Mosley",
+          "Frank Brewer",
+          "Rita Heacock",
+          "Phil Johnson",
+          "Gary LaBarre",
+          "Vince Mazz",
+          "Tami Smith"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Function Point Counting in a Real-Time Environment",
+        "authors": [
+          "David Garmus"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Software Metrics Capability Evaluation Methodology and Implementation",
+        "authors": [
+          "Faye C. Budlong",
+          "Judi A. Peterson"
+        ],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "GRASP/Ada 95: Visualization with Control Structure Diagrams",
+        "authors": [
+          "James H. Cross II",
+          "Kai H. Chang",
+          "T. Dean Hendrix"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "A Key to Level 3",
+        "authors": [
+          "Ernie Rains"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Defining Review Levels for Software Documentation",
+        "authors": [
+          "Connie Clayton"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "Survival Instinct",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75331": {
     "file": "f9f3b487-fcca-45fe-a71f-61c751d843f9",
     "volume": 8,
     "number": 11,
-    "articles": []
+    "articles": [
+      {
+        "title": "Software Development: Quo Vadis?",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "MIL-STD-498 and the CMM: How Do They Relate?",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Strategic Visioning",
+        "authors": [
+          "Chellam Embar"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Evaluation and Selection of Automated Configuration Management Tools",
+        "authors": [
+          "H. Ronald Berlack"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Living with Function Points",
+        "authors": [
+          "Lawrence Bernstein",
+          "Alex Lubashevsky"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Software Maintainability Metrics Models in Practice",
+        "authors": [
+          "Kurt D. Welker",
+          "Paul W. Oman"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "An Introduction to Function Point Analysis",
+        "authors": [
+          "Roger Heller"
+        ],
+        "start": 24,
+        "pdf": 25
+      },
+      {
+        "title": "Book Review: A Rigorous Approach to Quality",
+        "authors": [
+          "Johnnie Henderson",
+          "Bryce Ragland"
+        ],
+        "start": 27,
+        "pdf": 28
+      },
+      {
+        "title": "Book Review: The New Mythical Man-Month",
+        "authors": [
+          "Marshall R. Potter"
+        ],
+        "start": 28,
+        "pdf": 29
+      },
+      {
+        "title": "Ada: Dispelling the Myths",
+        "authors": [
+          "Diane Hamblen"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "Can You See It?",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 36,
+        "pdf": 35
+      }
+    ]
   },
   "75332": {
     "file": "90a7c222-b660-4d71-961f-0cb8ee6347b1",
     "volume": 8,
     "number": 10,
-    "articles": []
+    "articles": [
+      {
+        "title": "Testing Software-Intensive Systems: T&E Struggles for Answers",
+        "authors": [
+          "John Zerr",
+          "Steven Whitehead",
+          "James Barney"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "A Survey of Computer Programming Languages Currently Used in the Department of Defense: An Executive Summary",
+        "authors": [
+          "Audrey A. Hook"
+        ],
+        "start": 4,
+        "pdf": 5,
+        "etAl": true
+      },
+      {
+        "title": "Shipping the Right Products at the Right Time: A View of Development and Testing at Microsoft",
+        "authors": [
+          "Roger W. Sherman"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Translating C++ Software into Ada 95",
+        "authors": [
+          "Kimberly K. Uhde",
+          "Stephen R. Schach"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Why Is Technology Transfer so Hard?",
+        "authors": [
+          "Capers Jones"
+        ],
+        "start": 13,
+        "pdf": 14
+      },
+      {
+        "title": "Investing in Technology Adoption",
+        "authors": [
+          "Gary Petersen"
+        ],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "Using the CMM Effectively",
+        "authors": [
+          "Neil Potter"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "Process Assistance Visit: A Tool for Process Improvement",
+        "authors": [
+          "Bruce Benson"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "Software Configuration Management: Function or Discipline?",
+        "authors": [
+          "Alexa Marshall"
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "How Is MIL-STD-498 Being Used?",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 23,
+        "pdf": 24
+      },
+      {
+        "title": "Undergraduate Software Engineering Education",
+        "authors": [
+          "Gary Ford"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "On the Road to the Paperless Society",
+        "authors": [
+          "Joel Fleiss",
+          "James Peterka"
+        ],
+        "start": 26,
+        "pdf": 27
+      }
+    ]
   },
   "75333": {
     "file": "bea2938a-10a6-4c6e-9375-267aca776c33",
     "volume": 8,
     "number": 9,
-    "articles": []
+    "articles": [
+      {
+        "title": "The New DoD Clauses on Rights in Technical Data and Computer Software",
+        "authors": [
+          "Jerome S. Gabig Jr."
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "The Black Hole Syndrome—A Reprise",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Universal Metrics Tools",
+        "authors": [
+          "Gregory T. Daich",
+          "Alan E. Giles"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Improving Your Process for the Evaluation and Selection of Tools and Environments",
+        "authors": [
+          "Vicky Mosley"
+        ],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "Multilevel Network Security",
+        "authors": [
+          "Michael C. Cerone"
+        ],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "Open Distributed Computing and Ada: An Integration Case Study",
+        "authors": [
+          "Randall W. Lichota",
+          "Barry McArdle",
+          "Robert Vesprini"
+        ],
+        "start": 18,
+        "pdf": 23
+      },
+      {
+        "title": "A Correlational Study of the CMM and Software Development Performance",
+        "authors": [
+          "Patricia K. Lawlis",
+          "Robert M. Flowe",
+          "James B. Thordahl"
+        ],
+        "start": 21,
+        "pdf": 26
+      },
+      {
+        "title": "The Ada 95 Philosophy",
+        "authors": [
+          "S. Tucker Taft"
+        ],
+        "start": 26,
+        "pdf": 31
+      },
+      {
+        "title": "STSC On-Line Services Revisited",
+        "authors": [
+          "Paul W. Hewitt"
+        ],
+        "start": 30,
+        "pdf": 35
+      }
+    ]
   },
   "75334": {
     "file": "90873a1f-9514-4982-8af8-df6553d7179d",
     "volume": 8,
     "number": 8,
-    "articles": []
+    "articles": [
+      {
+        "title": "Getting the Air Force into the 21st Century",
+        "authors": [
+          "Ronald R. Fogleman"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "A Retrospective on the I-CASE Acquisition",
+        "authors": [
+          "Gary Case"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "DoD and the Global Information Infrastructure",
+        "authors": [
+          "Kenneth L. Alford"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "The Intelligent Use of Machine Intelligence",
+        "authors": [
+          "Edward A. Feigenbaum"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "The Three “R’s” of Mature System Development: Reuse, Reengineering, and Architecture",
+        "authors": [
+          "Frank Svoboda"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Making Metrics Work Miracles",
+        "authors": [
+          "David A. Haakenson",
+          "David R. Webb"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "A Practical Method for Design Validation of Critical Software Systems",
+        "authors": [
+          "Rex E. Gantenbein",
+          "Sung Y. Shin"
+        ],
+        "start": 23,
+        "pdf": 24
+      },
+      {
+        "title": "Transforming the Workplace into a Learning Organization",
+        "authors": [
+          "Eileen Steets Quann"
+        ],
+        "start": 27,
+        "pdf": 28
+      }
+    ]
   },
   "75335": {
     "file": "081b040c-1706-4ebf-bff3-d59ad520389e",
@@ -14064,25 +15952,384 @@
     "file": "d8d59418-fa54-4b81-956f-9a1f327dabec",
     "volume": 8,
     "number": 6,
-    "articles": []
+    "articles": [
+      {
+        "title": "A Navy Perspective on Software Acquisition",
+        "authors": [
+          "John G. Hekman"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "DoD Policy on Open Computing Architectures",
+        "authors": [
+          "John M. Deutch"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Comments Sought on Acquisition Guidelines",
+        "authors": [
+          "Daniel Romano"
+        ],
+        "start": 4,
+        "pdf": 5,
+        "id": "5-2"
+      },
+      {
+        "title": "Ada Gets ANSI",
+        "authors": [
+          "DISA"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Tony Wasserman Receives First Stevens Award",
+        "authors": [
+          "Elliot Chikofsky"
+        ],
+        "start": 5,
+        "pdf": 6,
+        "id": "6-2"
+      },
+      {
+        "title": "Strictly Serial Code",
+        "authors": [
+          "Scott R. Cannon"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Metrics Tools: Software Cost Estimation",
+        "authors": [
+          "Alan E. Giles",
+          "Dennis Barney"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "The Race to Level 3",
+        "authors": [
+          "Paul C. Oestreich",
+          "David R. Webb"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Electronic Data Interchange: Successful Reengineering Using IDEF",
+        "authors": [
+          "Timothy M. Chávez",
+          "Steven J. Lucks",
+          "John D. Yoder"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "DCMC and the Program Office",
+        "authors": [
+          "Terry A. Wilcox"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "The IDEF Process Modeling Methodology",
+        "authors": [
+          "Robert P. Hanrahan"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "Cost Realism Methodology for Software-Intensive Source Selection Activities",
+        "authors": [
+          "William Conrady"
+        ],
+        "start": 24,
+        "pdf": 25
+      },
+      {
+        "title": "Teaching Software Quality and Process Concepts: Experiences and Successes",
+        "authors": [
+          "Judy Bamberger",
+          "James Hook"
+        ],
+        "start": 27,
+        "pdf": 28
+      }
+    ]
   },
   "75337": {
     "file": "323e2aea-2324-4d38-a554-4378bbbc94af",
     "volume": 8,
     "number": 5,
-    "articles": []
+    "articles": [
+      {
+        "title": "An Army Perspective on Software Development",
+        "authors": [
+          "Otto J. Guenther"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "DoD Commitment to I-CASE",
+        "authors": [
+          "Emmett Paige Jr."
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Metrics Tools: Quality – Defect Tracking",
+        "authors": [
+          "Julie Kingsbury",
+          "Mark Dawood"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Why Isn’t Cleanroom the Universal Software Development Methodology?",
+        "authors": [
+          "Johnnie Henderson"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Metrics for Ada 95: Focus on Reliability and Maintainability",
+        "authors": [
+          "Paul A. Szulewski",
+          "Faye C. Budlong"
+        ],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "How We Achieved Level 3",
+        "authors": [
+          "Tom Westaway"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "Software Reuse Initiatives at Lockheed",
+        "authors": [
+          "Steven R. Christensen"
+        ],
+        "start": 26,
+        "pdf": 27
+      },
+      {
+        "title": "Demystifying Software Configuration Management",
+        "authors": [
+          "A. J. Marshall"
+        ],
+        "start": 29,
+        "pdf": 30
+      }
+    ]
   },
   "75338": {
     "file": "36fb01cf-2365-4cd3-9190-b45bdf6153b8",
     "volume": 8,
     "number": 4,
-    "articles": []
+    "articles": [
+      {
+        "title": "The Software Productivity Consortium Government Affiliate Program",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Changes from DOD-STD-2167A to MIL-STD-498",
+        "authors": [
+          "George A. Newberry"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "MIL-STD-498 Workshop",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "AFC4A’s Software Process Improvement and Software Support Missions",
+        "authors": [
+          "Joe Mattingly",
+          "Mark Lewis",
+          "Steve Boycan"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Lessons Learned from Implementing Requirements Traceability",
+        "authors": [
+          "Bala Ramesh",
+          "Curtis Stubbs",
+          "Timothy Powers",
+          "Michael Edwards"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Testing Object-Oriented Systems: A Status Report",
+        "authors": [
+          "Robert V. Binder"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "Automatic Test System Technology Survey",
+        "authors": [
+          "Robert Vaughn"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "Metrics Tools: Size",
+        "authors": [
+          "Gregory T. Daich",
+          "Gordon Price",
+          "Mark Dawood"
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "Ada Use in Europe",
+        "authors": [
+          "Les Dupaix"
+        ],
+        "start": 26,
+        "pdf": 27
+      },
+      {
+        "title": "How Long Does It Take to Learn Ada?",
+        "authors": [
+          "Eileen Steets Quann"
+        ],
+        "start": 30,
+        "pdf": 31
+      },
+      {
+        "title": "Power Words",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75339": {
     "file": "34a48e88-c52e-401e-81ba-b97f919f8b1b",
     "volume": 8,
     "number": 3,
-    "articles": []
+    "articles": [
+      {
+        "title": "Ada Language Revision Achieves International Standardization",
+        "authors": [
+          "Ada Resource Association"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Air Force Software Process Improvement",
+        "authors": [
+          "Steve Boycan",
+          "Joe Mattingly",
+          "Mark Lewis"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "The Joint Policy Coordinating Group for Computer Resources Management",
+        "authors": [
+          "Christopher J. Neubert"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "New STSC Reengineering On-Line Services",
+        "authors": [
+          "Mike Olsem"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Pattern-Based Architecture: Bridging Software Reuse and Cost Management",
+        "authors": [
+          "Paul E. McMahon"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Project Management Systems Featuring Process Enactment",
+        "authors": [
+          "David T. Myles Jr."
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "Ada Real-Time Executive Available by Internet",
+        "authors": [
+          "Phillip R. Acuff"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "Metrics Tools: Effort and Schedule",
+        "authors": [
+          "David R. Erickson",
+          "A. Todd Steadman"
+        ],
+        "start": 23,
+        "pdf": 24
+      },
+      {
+        "title": "Measure, Metric, or Indicator: What’s the Difference?",
+        "authors": [
+          "Bryce Ragland"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "Getting It Right",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75340": {
     "file": "7c46d53c-ccb6-43f8-b68d-fcd0f36c1138",
@@ -14124,53 +16371,818 @@
     "file": "0eb69eea-d675-4d4c-a1f8-efbeae2f0084",
     "volume": 8,
     "number": 1,
-    "articles": []
+    "articles": [
+      {
+        "title": "Team Risk Management",
+        "authors": [
+          "Ronald P. Higuera"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Ada 9X Project Report to the Public",
+        "authors": [
+          "Christine M. Anderson"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Software Reengineering at the STSC",
+        "authors": [
+          "Chris Sittenauer",
+          "Michael R. Olsem",
+          "John Balaban"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Business Process Redesign and the Legacy Systems Challenge",
+        "authors": [
+          "William M. Ulrich"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "A Comparison of Software Development Methodologies",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "Getting Inside Your Local Area Network: Tools, Techniques, and Resources",
+        "authors": [
+          "Drew Hamilton",
+          "Gary Ratterree",
+          "Paul Brutch",
+          "Anish Karmarkar",
+          "Shridhar Muppidi",
+          "Chris Cunningham",
+          "Eric Fisch",
+          "Udo Pooch"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "The Seventh Annual Software Technology Conference",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 24,
+        "pdf": 25
+      },
+      {
+        "title": "Technical Council on Software Engineering",
+        "authors": [
+          "Elliot Chikofsky"
+        ],
+        "start": 26,
+        "pdf": 27
+      },
+      {
+        "title": "Terms in Transition: Software Configuration Management Terminology",
+        "authors": [
+          "Kenneth Meiser"
+        ],
+        "start": 28,
+        "pdf": 29
+      },
+      {
+        "title": "Ada Information Clearinghouse",
+        "authors": [
+          "Susan Carlson"
+        ],
+        "start": 30,
+        "pdf": 31
+      },
+      {
+        "title": "Precision, Perfection, and the Pentium",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75342": {
     "file": "fb55176f-04e0-4998-8aac-53cd4def023d",
     "volume": 7,
     "number": 12,
-    "articles": []
+    "articles": [
+      {
+        "title": "Report of the Defense Science Board Task Force on Acquiring Defense Software Commercially",
+        "authors": [
+          "Office of the Under Secretary of Defense for Acquisition and Technology"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Software Complexity",
+        "authors": [
+          "Thomas J. McCabe",
+          "Arthur H. Watson"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Computer-Aided Software Test Tools for Unit Level Test",
+        "authors": [
+          "John J. Paliotta",
+          "William K. McCaffrey"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "More Experience with a Technology Transition Broker",
+        "authors": [
+          "Scott B. Dufaud"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Report of the Working Group on Reuse Education",
+        "authors": [
+          "Trudy Levine"
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "A Reusable Ada Real-Time Multiprocessing Executive for Military Systems",
+        "authors": [
+          "Phillip R. Acuff",
+          "Ron O’Guin",
+          "Mark Johannes",
+          "Joel Sherrill"
+        ],
+        "start": 26,
+        "pdf": 27
+      },
+      {
+        "title": "The Seventh Annual Software Technology Conference",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 30,
+        "pdf": 31
+      },
+      {
+        "title": "Bits and Pieces",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75343": {
     "file": "fe56ec9b-156e-4d0f-9b5b-2fddbfdf2606",
     "volume": 7,
     "number": 11,
-    "articles": []
+    "articles": [
+      {
+        "title": "DoD Policy on Software Acquisition Best Practices",
+        "authors": [
+          "Noel Longuemare",
+          "Emmett Paige Jr."
+        ],
+        "start": 2,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-2"
+      },
+      {
+        "title": "Air Force Policy on Data Element Standardization",
+        "authors": [
+          "Carl G. O’Berry",
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 3,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-3"
+      },
+      {
+        "title": "The Use of Metrics in Optimizing a Software Engineering Process",
+        "authors": [
+          "Peter Koester"
+        ],
+        "start": 5,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-5"
+      },
+      {
+        "title": "Engineering Function Points and Tracking System",
+        "authors": [
+          "Donald C. Umholtz",
+          "Arthur J. Leitgeb"
+        ],
+        "start": 9,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-9"
+      },
+      {
+        "title": "Engineering Function Points and Earned Value Tracking Systems",
+        "authors": [
+          "Irwin L. Brooks"
+        ],
+        "start": 14,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-14"
+      },
+      {
+        "title": "The Automated Test Planning System: An Expert System Tool for T&E Oversight",
+        "authors": [
+          "M. Scott Roth"
+        ],
+        "start": 15,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-15"
+      },
+      {
+        "title": "The Software Architecture Renaissance",
+        "authors": [
+          "Paul Kogut",
+          "Paul Clements"
+        ],
+        "start": 20,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-20"
+      },
+      {
+        "title": "Improved Usability from a System Upgrade",
+        "authors": [
+          "Scott S. Heiner"
+        ],
+        "start": 24,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-24"
+      },
+      {
+        "title": "Documentation is Important",
+        "authors": [
+          "Curtis R. Cook",
+          "Marcello A. Visconti"
+        ],
+        "start": 26,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-26"
+      },
+      {
+        "title": "ISO 9000 in the Department of Defense",
+        "authors": [
+          "Mark Dawood",
+          "Leo G. Egan"
+        ],
+        "start": 28,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-28"
+      },
+      {
+        "title": "Points to Ponder",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-32"
+      }
+    ],
+    "note": "Only the cover and contents survive in this NPS file. Page numbers refer to the printed issue.",
+    "coverOnly": true
   },
   "75344": {
     "file": "ba8e8802-641d-43c1-a96c-eb40e9e5ac5c",
     "volume": 7,
     "number": 10,
-    "articles": []
+    "articles": [
+      {
+        "title": "Let’s Write Finis to the Black Hole Syndrome",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "DoD Policy on the Use of Ada",
+        "authors": [
+          "Noel Longuemare",
+          "Emmett Paige Jr."
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Organizational Definition: A Methodic Approach to Effective Metrics",
+        "authors": [
+          "Marek Wakulczyk"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Lockheed’s Project SEPG Guidebook, or “Now that we can spell S-E-P-G, what next?”",
+        "authors": [
+          "Sandy McGill"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Software Inspections at Applicon",
+        "authors": [
+          "Barbara Spencer"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Applying Rapid Prototyping Techniques in the Requirements Engineering Environment",
+        "authors": [
+          "Ramon Acosta",
+          "Carla Burns",
+          "William Rzepka",
+          "James Sidoran"
+        ],
+        "start": 18,
+        "pdf": 19
+      },
+      {
+        "title": "Why Does Software Cost So Much?",
+        "authors": [
+          "Tom DeMarco"
+        ],
+        "start": 28,
+        "pdf": 29
+      },
+      {
+        "title": "Delusions of Power",
+        "authors": [
+          "Elizabeth Starrett"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75345": {
     "file": "abc0ad5f-f4f9-48b0-a88e-98cdd96c1c0c",
     "volume": 7,
     "number": 9,
-    "articles": []
+    "articles": [
+      {
+        "title": "DoD Policy on the Future of MILSPEC",
+        "authors": [
+          "William J. Perry"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "DoD Policy on Software Maturity Criteria for OT&E",
+        "authors": [
+          "L. H. Frame"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Is Your Program’s Software Ready for OT&E?",
+        "authors": [
+          "Norm Brown"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "The Impact of Evolving the Capability Maturity Model to Version 1.1",
+        "authors": [
+          "Mark C. Paulk",
+          "Suzanne M. Garcia"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Achieving Higher SEI Levels",
+        "authors": [
+          "Michael K. Daskalantonakis"
+        ],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "Ada 9X Project Report to the Public",
+        "authors": [
+          "Christine M. Anderson"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "Marching Toward a Software Reuse Future",
+        "authors": [
+          "Jag Sodhi",
+          "Milton Smith"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "Building a Phased, Structured Approach to Reengineering Legacy Software Systems",
+        "authors": [
+          "Tammy Taylor",
+          "Frank Sparks",
+          "Chris Wild",
+          "Kurt J. Maly"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Training Wheels on a Harley",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75346": {
     "file": "18ae9f67-fc7e-4405-87a1-8c26ce86a168",
     "volume": 7,
     "number": 8,
-    "articles": []
+    "articles": [
+      {
+        "title": "Predictability",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Training – Your Competitive Edge in the ’90s",
+        "authors": [
+          "Eileen Steets Quann"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "The Object-Oriented Design of Intelligent Test Systems",
+        "authors": [
+          "John W. Sheppard",
+          "Gerald C. Hadfield"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Software Reengineering for the Future with Ada – Lesson Learned at USSTRATCOM",
+        "authors": [
+          "Charles Locascio",
+          "Matt Darpel",
+          "Jeff Mailley"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "STARS Demonstration Projects: Status Update",
+        "authors": [
+          "Dan Burton",
+          "Dominique Guay",
+          "John Willison",
+          "Glenn Dillard"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "The STSC and the Internet",
+        "authors": [
+          "Rick Dahl"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "Up Close and Personal",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75347": {
     "file": "7517e358-f2a2-4cf9-820f-92f9e8888ff6",
     "volume": 7,
     "number": 7,
-    "articles": []
+    "articles": [
+      {
+        "title": "Software as a Force Multiplier",
+        "authors": [
+          "Peter A. Kind"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "A Global Information Infrastructure for the War Fighter",
+        "authors": [
+          "Carl G. O’Berry"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Air Force Policies on Attaining SEI CMM Levels",
+        "authors": [
+          "Lloyd K. Mosemann II",
+          "Darleen A. Druyun"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "DoD Software and the National Information Infrastructure",
+        "authors": [
+          "Kenneth L. Alford"
+        ],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "Software Process Automation: A Technology Whose Time Has Come?",
+        "authors": [
+          "Alan M. Christie"
+        ],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "The Power of Integrated Methods During the Development of Software Components",
+        "authors": [
+          "David Gelperin"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "STSC Adds FTP and Gopher Services",
+        "authors": [
+          "Rick Dahl"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "Letter to the Editor",
+        "authors": [
+          "Boris Beizer"
+        ],
+        "start": 23,
+        "pdf": 24
+      },
+      {
+        "title": "Terms in Transition: Software Testing Terminology",
+        "authors": [
+          "Gordon Price"
+        ],
+        "start": 27,
+        "pdf": 28
+      },
+      {
+        "title": "Ephemeral Information",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75348": {
     "file": "41e21c89-a295-4468-9e57-e174690b7301",
     "volume": 7,
     "number": 6,
-    "articles": []
+    "articles": [
+      {
+        "title": "Predictable Software: Order Out of Chaos",
+        "authors": [
+          "Emmett Paige Jr."
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "A Navy Perspective on Software Engineering",
+        "authors": [
+          "John G. Hekman"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Software Test and Evaluation Panel",
+        "authors": [
+          "Adele McCullough-Graham"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Predictive Quality Control with Software Inspections",
+        "authors": [
+          "Robert G. Ebenau"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Object-Oriented Ada Using State Controlled Implementation",
+        "authors": [
+          "Randy Morris",
+          "Boyd Tidwell"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "Testing for the Future",
+        "authors": [
+          "Edward Miller",
+          "George J. Symons",
+          "Deborah Steiner"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "Achieving the Promise of the Client/Server Concept",
+        "authors": [
+          "Wanda R. Black"
+        ],
+        "start": 24,
+        "pdf": 25
+      },
+      {
+        "title": "Letter to the Editor",
+        "authors": [
+          "Alexander J. Polack"
+        ],
+        "start": 27,
+        "pdf": 28
+      },
+      {
+        "title": "Letter from the Publisher",
+        "authors": [
+          "Peter M. Vaccaro"
+        ],
+        "start": 27,
+        "pdf": 28,
+        "id": "28-2"
+      },
+      {
+        "title": "A New PAL on the Internet",
+        "authors": [
+          "James A. Hess"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "The Circular File",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75349": {
     "file": "19e34436-2ca5-43f6-851e-c04d026e7def",
-    "articles": []
+    "articles": [
+      {
+        "title": "Defense Policy on Early Use of Ada 9X",
+        "authors": [
+          "Emmett Paige Jr."
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Ada 9X Project Report to the Public",
+        "authors": [
+          "Christine M. Anderson"
+        ],
+        "start": 2,
+        "pdf": 3,
+        "id": "3-2"
+      },
+      {
+        "title": "The SEI Core Measures: Background Information and Recommendations for Use and Implementation",
+        "authors": [
+          "Anita D. Carleton",
+          "Robert E. Park",
+          "Wolfhart B. Goethert"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Transitioning Automation for Process Enactment",
+        "authors": [
+          "James R. Milligan"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Testing ... Testing ...",
+        "authors": [
+          "Phil Koltun"
+        ],
+        "start": 18,
+        "pdf": 19
+      },
+      {
+        "title": "Improving the Testing Process Using the SEI CMM",
+        "authors": [
+          "Gregory T. Daich"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "The ACES: A Tool for Ada Compiler Implementors",
+        "authors": [
+          "Thomas Norris"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "Study Points Way to More Effective Software Reuse",
+        "authors": [
+          "Fred Hills"
+        ],
+        "start": 23,
+        "pdf": 24
+      },
+      {
+        "title": "Air Force Defense Software Repository System",
+        "authors": [
+          "Kendra Tarver"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Army Reuse Center Tackles CASE-Based Reuse",
+        "authors": [
+          "Hamid Samadani",
+          "Marrea Riggs"
+        ],
+        "start": 28,
+        "pdf": 29
+      },
+      {
+        "title": "Great Expectations and Dismal Realities",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75350": {
     "file": "321eb203-7562-4516-9184-1d331431409c",
@@ -14205,19 +17217,404 @@
   },
   "75351": {
     "file": "169d8ff1-3179-4201-8543-4a5de5f0a85e",
-    "articles": []
+    "articles": [
+      {
+        "title": "New Air Force Policy on Artificial Intelligence",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "An Effective AI Shop",
+        "authors": [
+          "Gary E. Kelly",
+          "Larry V. Kirkland"
+        ],
+        "start": 2,
+        "pdf": 3,
+        "id": "3-2"
+      },
+      {
+        "title": "Final Plans Set for STC-94",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "The Reuse Capability Model",
+        "authors": [
+          "Ted Davis"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Reuse Products Available",
+        "authors": [],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Formal Specification of Software",
+        "authors": [
+          "Greg Jones"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Continuous Process Improvement for Software: Database Validation and Cost-Benefit Analyses",
+        "authors": [
+          "Linda Hale"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Ada 9X Project Report to the Public",
+        "authors": [
+          "Christine M. Anderson"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "Retrospective on Software from the Year 2001",
+        "authors": [
+          "Boris Beizer"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "It’s Time for ISO 9000",
+        "authors": [
+          "Mark Dawood"
+        ],
+        "start": 26,
+        "pdf": 27
+      },
+      {
+        "title": "A Risk Management Bibliography",
+        "authors": [
+          "Ken Dymond"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "DTIC Support for Modeling and Simulation",
+        "authors": [
+          "Marcie Stone"
+        ],
+        "start": 30,
+        "pdf": 31
+      },
+      {
+        "title": "Stop the Presses!",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75352": {
     "file": "29538fe0-7444-4e1b-9572-add80042ee40",
-    "articles": []
+    "articles": [
+      {
+        "title": "Service Leaders Encourage Participation in Software Technology Conference",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Identifying Automated Information Systems for Software Reengineering",
+        "authors": [
+          "Tamra Moore"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Process Improvement and the Corporate Balance Sheet",
+        "authors": [
+          "Raymond Dion"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Taking Credit for Process Improvement",
+        "authors": [],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Organizing a Process Improvement Initiative",
+        "authors": [],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "Raytheon Training Program",
+        "authors": [],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Continuous Process Improvement for Software: Data Definition, Automation, and Essential Analyses",
+        "authors": [
+          "Linda Hale"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "Assessment Metrics for Use with the Capability Maturity Model: Are We Improving?",
+        "authors": [
+          "S. J. Leadabrand",
+          "W. E. Burns"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "Document Management Awareness is Increasing",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "Preparing to Reengineer",
+        "authors": [
+          "Michael R. Olsem"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Terms in Transition: Document Management Terminology",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "Dirty Little Secrets",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75353": {
     "file": "e49b354a-95dd-4814-a2ce-0eb2bfd64b53",
-    "articles": []
+    "articles": [
+      {
+        "title": "Policy on Use of Software Development Capability Evaluation in Source Selections",
+        "authors": [
+          "Darleen A. Druyun"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Air Force Software Release Policy",
+        "authors": [
+          "Carl G. O’Berry"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Software Reuse Incentive Policy",
+        "authors": [
+          "Darleen A. Druyun"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Synergistic SEEs",
+        "authors": [
+          "James Milligan"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Beyond the Technical Comfort Zone: Exploring the Complexities of Software Engineering Systems",
+        "authors": [
+          "Stuart Jeans"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Incremental Reengineering: Keeping Control of Software",
+        "authors": [
+          "Arthur Watson"
+        ],
+        "start": 13,
+        "pdf": 14
+      },
+      {
+        "title": "Prototypes: Tools That Can Be Used and Misused",
+        "authors": [
+          "Kevin Dolan"
+        ],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "Chiron Available by FTP",
+        "authors": [
+          "Kari A. Forester"
+        ],
+        "start": 18,
+        "pdf": 19
+      },
+      {
+        "title": "Ada 9X Project Report to the Public",
+        "authors": [
+          "Christine M. Anderson"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "SPA Support Services Available",
+        "authors": [
+          "Evelyn DePalma"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "An Introduction to the Base-Level System Modernization’s Software Development Plan",
+        "authors": [
+          "Edward Pollock"
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "Network Upgrade Continued",
+        "authors": [
+          "Richard L. White"
+        ],
+        "start": 23,
+        "pdf": 24
+      },
+      {
+        "title": "Software Reuse Training",
+        "authors": [
+          "John F. Hovell"
+        ],
+        "start": 26,
+        "pdf": 27
+      },
+      {
+        "title": "Haven’t We Seen This Movie Before?",
+        "authors": [
+          "Randy Morris"
+        ],
+        "start": 28,
+        "pdf": 29
+      },
+      {
+        "title": "Bottlenecks: A Real Pain?",
+        "authors": [
+          "Joe G. Baker"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "The Other SEE",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75354": {
     "file": "9424c646-a27f-49be-9ebe-60ee7c21caae",
-    "articles": []
+    "articles": [
+      {
+        "title": "The Human Face of Engineering Technology",
+        "authors": [
+          "Miriam F. Browning"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "A Software Engineering Approach to User Interface Management Systems",
+        "authors": [
+          "Richard N. Taylor",
+          "Kari A. Forester"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Software Quality and Testing: What DoD Can Learn from Commercial Practices",
+        "authors": [
+          "Mark R. Kindl"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Software Reengineering for the Future with Ada",
+        "authors": [
+          "Charles J. Locascio",
+          "Matthew M. Darpel"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "Complex Data and the DoD Data Administration Program",
+        "authors": [
+          "Ronald S. Merriman"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Army Reuse Center Services",
+        "authors": [
+          "Marrea H. Riggs"
+        ],
+        "start": 30,
+        "pdf": 31
+      },
+      {
+        "title": "Searching for John Cleese",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 32,
+        "pdf": 33
+      }
+    ]
   },
   "75355": {
     "file": "6337bf91-b709-48c6-ab16-e164baeb966e",
@@ -14253,17 +17650,432 @@
   "75356": {
     "file": "071e7e02-9818-49ce-bf9b-8c20cb87dd62",
     "number": 40,
-    "articles": []
+    "articles": [
+      {
+        "title": "Lower Transaction Costs—The Keys to CALS",
+        "authors": [
+          "Paul A. Strassmann"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "New is Good—Is Ada Too Old?",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Incorporating IEEE Std 1044 Into Your Anomaly Tracking Process",
+        "authors": [
+          "Cynthia L. Brehmer",
+          "Jaya R. Carl"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Motivation for Process-Driven Development",
+        "authors": [
+          "James W. Over"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "Favorite Rice Recipes: The C4I2 Muddle",
+        "authors": [
+          "Douglas Lobdell Jr."
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Senior Officers Invite Participation in STC-93",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 28,
+        "pdf": 29
+      },
+      {
+        "title": "Information Mission Area Bulletin Board System",
+        "authors": [
+          "Ken Alford",
+          "Mark Fichton"
+        ],
+        "start": 38,
+        "pdf": 39
+      },
+      {
+        "title": "Working Smarter With The Internet",
+        "authors": [
+          "Dolly Samson"
+        ],
+        "start": 39,
+        "pdf": 40
+      },
+      {
+        "title": "Terms in Transition: Documentation Terminology",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 44,
+        "pdf": 45
+      },
+      {
+        "title": "Customers Respond to Electronic Customer Services",
+        "authors": [
+          "Randy Wright"
+        ],
+        "start": 46,
+        "pdf": 47
+      },
+      {
+        "title": "The Russians Are Coming! The Russians Are Coming!",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 48,
+        "pdf": 49
+      }
+    ]
   },
   "75357": {
     "file": "9546b32e-f88b-41f0-af12-20557f4ee6b4",
     "number": 39,
-    "articles": []
+    "articles": [
+      {
+        "title": "Major Information Management Policy Directive Issued",
+        "authors": [
+          "Harry E. Pontius"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Electronic Data Interchange: DoD Takes the Lead in Federal-Wide Solution",
+        "authors": [
+          "John Yankoviak"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Practical Design Methods",
+        "authors": [
+          "Greg Jones"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "The Cleanroom Software Development Process",
+        "authors": [
+          "Harlan D. Mills"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Call for Process Descriptions",
+        "authors": [
+          "Steve Friend"
+        ],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "Evaluating AI-ESTATE Standards Compliance Using a FIR",
+        "authors": [
+          "Larry V. Kirkland",
+          "John W. Sheppard",
+          "William R. Simpson"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "Testing Support at the SEI CMM Level 1",
+        "authors": [
+          "Gregory T. Daich"
+        ],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "Lessons Learned from Two Years of Inspection Data",
+        "authors": [
+          "Edward F. Weller"
+        ],
+        "start": 23,
+        "pdf": 24
+      },
+      {
+        "title": "Tool for Tailoring DIDs Available from the STSC",
+        "authors": [
+          "John G. Balaban"
+        ],
+        "start": 28,
+        "pdf": 29
+      },
+      {
+        "title": "Ada 9X Project Report to the Public",
+        "authors": [
+          "Christine M. Anderson"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "Critiques of Reengineering Handbook Sought",
+        "authors": [
+          "Michael R. Olsem"
+        ],
+        "start": 29,
+        "pdf": 30,
+        "id": "30-2"
+      },
+      {
+        "title": "Product Critiques Revisited",
+        "authors": [
+          "Gary Petersen",
+          "Gregory T. Daich"
+        ],
+        "start": 30,
+        "pdf": 31
+      },
+      {
+        "title": "Book Review: Is U.S. Software at Risk?",
+        "authors": [
+          "Capers Jones"
+        ],
+        "start": 31,
+        "pdf": 32
+      },
+      {
+        "title": "More Than Your Money’s Worth!",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 33,
+        "pdf": 34
+      },
+      {
+        "title": "An Introduction to Internet Services: TELNET, FTP, Resolve, and Archie",
+        "authors": [
+          "Val C. Kartchner"
+        ],
+        "start": 35,
+        "pdf": 36
+      },
+      {
+        "title": "STSC Expands Customer Support",
+        "authors": [
+          "Randy Wright"
+        ],
+        "start": 39,
+        "pdf": 40
+      },
+      {
+        "title": "Terms in Transition: A Software Reuse Lexicon",
+        "authors": [
+          "Mike Ogush"
+        ],
+        "start": 41,
+        "pdf": 42
+      },
+      {
+        "title": "That Dreaded Learning Curve",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 48,
+        "pdf": 49
+      }
+    ]
   },
   "75358": {
     "file": "2a0368f5-6574-47c0-b6ae-c6c85e176c93",
     "number": 38,
-    "articles": []
+    "articles": [
+      {
+        "title": "Ada CIDSE for MIS: A Case Study",
+        "authors": [
+          "Charles L. Shrontz"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Ada Announcements",
+        "authors": [
+          "Les Dupaix"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Reengineering Experiences Sought",
+        "authors": [
+          "Michael R. Olsem",
+          "Chris Sittenauer"
+        ],
+        "start": 6,
+        "pdf": 7,
+        "id": "7-2"
+      },
+      {
+        "title": "Information Technology Policy Board Meetings, October 14 and 28, 1992",
+        "authors": [
+          "David K. Schottel"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "CALS: What Is It, and Why Should I Care?",
+        "authors": [
+          "George P. Elwood"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "A New President",
+        "authors": [
+          "Fred Nichols"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Multiple Inheritance in Ada 9X",
+        "authors": [
+          "S. Tucker Taft"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Back to the Future through Reengineering: The Santa Barbara 1 Reengineering Workshop",
+        "authors": [
+          "Chris Sittenauer",
+          "Michael R. Olsem"
+        ],
+        "start": 14,
+        "pdf": 15
+      },
+      {
+        "title": "Help Wanted on CASE Tool Implementation Standard",
+        "authors": [
+          "Tom Vollman"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "Process Assessments and Software Risks",
+        "authors": [
+          "Capers Jones"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "WISR’92: The Fifth Annual Workshop on Software Reuse",
+        "authors": [
+          "Martin Griss",
+          "Will Tracz"
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "Volatility Points and Software Supportability",
+        "authors": [
+          "Glenn G. Butcher"
+        ],
+        "start": 22,
+        "pdf": 23
+      },
+      {
+        "title": "An Integrated Command and Control System",
+        "authors": [
+          "Ken Knapp"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Ada Portability Problems?",
+        "authors": [
+          "Vivian M. Gaetano",
+          "Carol E. St. Denis"
+        ],
+        "start": 27,
+        "pdf": 28
+      },
+      {
+        "title": "Software Process Improvement: A Success Story",
+        "authors": [
+          "Walter H. Lipke",
+          "Kelley L. Butler"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "New Documentation Offerings Emphasize SGML and Document Management",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 32,
+        "pdf": 33
+      },
+      {
+        "title": "How to Program in Ada 9X, Using Ada 83",
+        "authors": [
+          "Erhard Ploedereder"
+        ],
+        "start": 34,
+        "pdf": 35
+      },
+      {
+        "title": "Inspections Are Needed Now More than Ever",
+        "authors": [
+          "Bryce Ragland"
+        ],
+        "start": 40,
+        "pdf": 41
+      },
+      {
+        "title": "Scientists Discover New Element: Administratium",
+        "authors": [
+          "Scalpel"
+        ],
+        "start": 41,
+        "pdf": 42
+      },
+      {
+        "title": "Plan Now to Attend STC-93",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 44,
+        "pdf": 45
+      },
+      {
+        "title": "The Comics Byte Back",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 48,
+        "pdf": 49
+      }
+    ]
   },
   "75359": {
     "file": "d5da31ef-685e-403b-abb1-c09a880952ff",
@@ -14312,7 +18124,158 @@
   "75360": {
     "file": "e6d83840-b901-467a-b5ab-470e41c81243",
     "number": 36,
-    "articles": []
+    "articles": [
+      {
+        "title": "Improving Software Quality through Measurement",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "I-CASE RFP Receives Pentagon Accolades",
+        "authors": [
+          "Paul A. Strassmann"
+        ],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Information Technology Policy Board Meeting, August 28, 1992",
+        "authors": [
+          "David K. Schottel"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "The CIM Software Process Improvement Program",
+        "authors": [
+          "Robert McFeeley",
+          "David Diskin"
+        ],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Information Management Topics: Systems Integration – A DoD Core Competency",
+        "authors": [
+          "Paul A. Strassmann"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "View from the Secretariat: Broadening the Base: The Secure System Market",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Attention All Doc Users",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Contrasts: Ada 9X and C++",
+        "authors": [
+          "Edmond Schonberg"
+        ],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "Military Ph.D. Needed to Manage USAF Research",
+        "authors": [
+          "Charles J. Holland"
+        ],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "The Content Data Model",
+        "authors": [
+          "Bryan K. Caporlette"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "An Ada Decimal Arithmetic Capability",
+        "authors": [
+          "Benjamin M. Brosgol",
+          "Robert I. Eachus",
+          "David E. Emery"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "The Tools of Ada CIDSE",
+        "authors": [
+          "Charles L. Shrontz"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Information Needed on Documentation Process Maturity Model",
+        "authors": [
+          "Curtis R. Cook"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "An Introduction to CARDS",
+        "authors": [
+          "Kurt Wallnau"
+        ],
+        "start": 30,
+        "pdf": 31
+      },
+      {
+        "title": "Software Engineering and Reuse at the USAF SSC",
+        "authors": [
+          "Ron Obranovich",
+          "Ernie Rains",
+          "Ted Blanchard",
+          "Daniel Brown"
+        ],
+        "start": 32,
+        "pdf": 33
+      },
+      {
+        "title": "The American Software Industry: At the Crossroads",
+        "authors": [
+          "Richard E. Broome"
+        ],
+        "start": 36,
+        "pdf": 37
+      },
+      {
+        "title": "Terms in Transition: Software Process Terminology",
+        "authors": [
+          "Shane Atkinson"
+        ],
+        "start": 41,
+        "pdf": 42
+      },
+      {
+        "title": "Kindred Spirits",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 44,
+        "pdf": 45
+      }
+    ]
   },
   "75361": {
     "file": "3131a3c9-dfad-4551-a562-f27c04b8004f",
@@ -14349,121 +18312,1871 @@
   "75362": {
     "file": "0a7a252c-3388-40e1-a60e-9cd900b799dc",
     "number": 34,
-    "articles": []
+    "articles": [
+      {
+        "title": "STARS Update",
+        "authors": [
+          "John T. Foreman"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Surviving an SEI Assessment",
+        "authors": [
+          "William Pierce"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Objections to Ada Sought",
+        "authors": [
+          "Les Dupaix"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Information Management Topics: Make Personal Computers an Item of Supply",
+        "authors": [
+          "Paul A. Strassmann"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "View from the Secretariat: Misplaced Priorities?",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "CIM Technical Initiatives – Tape Summary",
+        "authors": [
+          "David Norem"
+        ],
+        "start": 12,
+        "pdf": 13,
+        "id": "13-2"
+      },
+      {
+        "title": "Ada CIDSE for MIS",
+        "authors": [
+          "Charles Shrontz"
+        ],
+        "start": 13,
+        "pdf": 14
+      },
+      {
+        "title": "STAR ’92 Conference Report",
+        "authors": [
+          "Bryce Ragland"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "A Re-engineering Economics Model",
+        "authors": [
+          "Michael Wood"
+        ],
+        "start": 20,
+        "pdf": 21
+      },
+      {
+        "title": "Requirements Generation Using INFORUM",
+        "authors": [
+          "Cathi Sparaco"
+        ],
+        "start": 24,
+        "pdf": 25
+      },
+      {
+        "title": "Rome Laboratory",
+        "authors": [
+          "Samuel A. DiNitto Jr."
+        ],
+        "start": 26,
+        "pdf": 27
+      },
+      {
+        "title": "Software Process Technology Analysis",
+        "authors": [
+          "Anne J. Clough"
+        ],
+        "start": 34,
+        "pdf": 35
+      },
+      {
+        "title": "Trade-ins for Mentor Graphics Tools",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 36,
+        "pdf": 37
+      },
+      {
+        "title": "Losing It—An Essay on World-Class Competition",
+        "authors": [
+          "Boris Beizer"
+        ],
+        "start": 38,
+        "pdf": 39
+      },
+      {
+        "title": "Multimedia’s Future is Within Our Reach",
+        "authors": [
+          "Arana J. Greenberg",
+          "Hiroyuki Ochi"
+        ],
+        "start": 42,
+        "pdf": 43
+      },
+      {
+        "title": "It’s the Law",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 48,
+        "pdf": 49
+      }
+    ]
   },
   "75363": {
     "file": "bd2cdbdf-ba5b-406a-9e54-4b498327d15e",
     "number": 33,
-    "articles": []
+    "articles": [
+      {
+        "title": "Joining Forces to Engineer Success: The DoD Context",
+        "authors": [
+          "Paul A. Strassmann"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Software Management",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "DoD Commitment to Ada Remains Firm",
+        "authors": [
+          "Cynthia Kendall"
+        ],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "It Just Keeps Getting Better!",
+        "authors": [
+          "Dana Dovenbarger"
+        ],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Snapshots from STC-92",
+        "authors": [
+          "Staff"
+        ],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "Knowledge-Based Systems: A Tools Taxonomy",
+        "authors": [
+          "Michael Olsem"
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "SSA Automates 2167A Requirements Specifications",
+        "authors": [
+          "Derk Mitchell",
+          "Norma Stopyra"
+        ],
+        "start": 24,
+        "pdf": 25
+      },
+      {
+        "title": "Software Engineering Institute Seeks Resident Affiliates",
+        "authors": [
+          "Mark Coticchia"
+        ],
+        "start": 24,
+        "pdf": 25,
+        "id": "25-2"
+      },
+      {
+        "title": "Ada9X Project Report to the Public, May 1992",
+        "authors": [
+          "Christine M. Anderson"
+        ],
+        "start": 25,
+        "pdf": 26
+      },
+      {
+        "title": "Successfully Coping with Dynamic Software Requirements Baselines",
+        "authors": [
+          "Michael P. Wiedemer"
+        ],
+        "start": 27,
+        "pdf": 28
+      },
+      {
+        "title": "Network Upgrade",
+        "authors": [
+          "Richard White"
+        ],
+        "start": 29,
+        "pdf": 30
+      },
+      {
+        "title": "E-SLCSE: A Process-Oriented SEE Framework",
+        "authors": [
+          "James Milligan"
+        ],
+        "start": 31,
+        "pdf": 32
+      },
+      {
+        "title": "Air Force: Technology Integrators Train for Improvement Challenge",
+        "authors": [
+          "Tom Blow"
+        ],
+        "start": 32,
+        "pdf": 33
+      },
+      {
+        "title": "Open Forum: The Need to Change the Environment",
+        "authors": [
+          "Hiroyuki Ochi"
+        ],
+        "start": 33,
+        "pdf": 34
+      },
+      {
+        "title": "Accessing Ada Information Clearinghouse Electronic Services",
+        "authors": [
+          "AdaIC Staff"
+        ],
+        "start": 36,
+        "pdf": 37
+      },
+      {
+        "title": "Requirements Analysis and Design Terminology",
+        "authors": [
+          "Steve Friend"
+        ],
+        "start": 37,
+        "pdf": 38
+      },
+      {
+        "title": "Computer Collectives",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 40,
+        "pdf": 41
+      }
+    ]
   },
   "75364": {
     "file": "946eae9e-ccde-4659-9e93-7d3387232ea6",
     "number": 32,
-    "articles": []
+    "articles": [
+      {
+        "title": "The Spectrum of STSC Support",
+        "authors": [],
+        "start": 1,
+        "pdf": 2,
+        "end": 4
+      },
+      {
+        "title": "Ada Whips Assembly!",
+        "authors": [
+          "Terence W. Elam",
+          "Patricia K. Lawlis"
+        ],
+        "start": 5,
+        "pdf": 6,
+        "end": 6
+      },
+      {
+        "title": "Time to Re-engineer?",
+        "authors": [
+          "Chris Sittenauer",
+          "Mike Olsem"
+        ],
+        "start": 7,
+        "pdf": 8,
+        "end": 10
+      },
+      {
+        "title": "Technology Reports Now Available",
+        "authors": [
+          "Gary Petersen"
+        ],
+        "start": 11,
+        "pdf": 12,
+        "end": 12
+      },
+      {
+        "title": "Reusable Software Components",
+        "authors": [],
+        "start": 13,
+        "pdf": 14,
+        "end": 17
+      },
+      {
+        "title": "STARS Technology Demonstration Days",
+        "authors": [],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "Software Maintenance – Avoiding the Crisis",
+        "authors": [],
+        "start": 18,
+        "pdf": 19,
+        "end": 19
+      },
+      {
+        "title": "Terms in Transition: Project Management Terminology",
+        "authors": [
+          "A. Todd Steadman"
+        ],
+        "start": 21,
+        "pdf": 22
+      },
+      {
+        "title": "Curmudgeon’s Corner",
+        "authors": [],
+        "start": 24,
+        "pdf": 25
+      }
+    ]
   },
   "75365": {
     "file": "319b447d-f843-4c08-8ea0-b70ed0567fd6",
     "number": 31,
-    "articles": []
+    "articles": [
+      {
+        "title": "The Use of the Ada Computer Language: The DoD Context",
+        "authors": [
+          "Paul A. Strassmann"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Software Technology Conference: The Main Event",
+        "authors": [],
+        "start": 1,
+        "pdf": 2,
+        "id": "2-2"
+      },
+      {
+        "title": "Ada: Vital to the Industrial Base",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Ada 9X News",
+        "authors": [
+          "Chris Anderson"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Software Reuse in Japan",
+        "authors": [],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Side Meetings",
+        "authors": [],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Navy Reuse",
+        "authors": [],
+        "start": 11,
+        "pdf": 12,
+        "id": "12-2"
+      },
+      {
+        "title": "Statistical Process Control Software",
+        "authors": [],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "Successful Expert Systems",
+        "authors": [
+          "Mike Olsem"
+        ],
+        "start": 13,
+        "pdf": 14
+      },
+      {
+        "title": "F-22 to Use ADARTS",
+        "authors": [],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "Terms in Transition",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "STSC Services",
+        "authors": [],
+        "start": 18,
+        "pdf": 19
+      },
+      {
+        "title": "Postscript",
+        "authors": [
+          "Robert Bliss"
+        ],
+        "start": 20,
+        "pdf": 21
+      }
+    ]
   },
   "75366": {
     "file": "c7d0df23-c676-43c8-b002-0eff7c9ef37c",
     "number": 30,
-    "articles": []
+    "articles": [
+      {
+        "title": "Classifying Test Tools",
+        "authors": [
+          "Gregory T. Daich"
+        ],
+        "start": 1,
+        "pdf": 2,
+        "end": 6
+      },
+      {
+        "title": "Changes in STSC and CrossTalk",
+        "authors": [],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "USAF STSC SEE LSE Joins DARPA STARS DJAG",
+        "authors": [],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Call for Input to Tailoring Report",
+        "authors": [],
+        "start": 7,
+        "pdf": 8,
+        "id": "8-2"
+      },
+      {
+        "title": "Software Inspections: More Than a Hunt for Errors",
+        "authors": [
+          "Don O’Neill"
+        ],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "Case Studies Needed on Re-engineering to Ada",
+        "authors": [],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "1750A Ada Compiler Beta Release",
+        "authors": [],
+        "start": 11,
+        "pdf": 12,
+        "id": "12-2"
+      },
+      {
+        "title": "How Good Is It?",
+        "authors": [],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "Strassmann, Mosemann, Ludwig to Speak at STC-92",
+        "authors": [],
+        "start": 13,
+        "pdf": 14
+      },
+      {
+        "title": "Software Process Diagram: Where Do We Start?",
+        "authors": [],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "Navy Shares Software",
+        "authors": [],
+        "start": 16,
+        "pdf": 17
+      },
+      {
+        "title": "Open Forum: Network Upgrade",
+        "authors": [],
+        "start": 17,
+        "pdf": 18
+      },
+      {
+        "title": "AFCAA Software Cost Estimating Activities",
+        "authors": [],
+        "start": 18,
+        "pdf": 19
+      },
+      {
+        "title": "MCCR Software Handbook Available",
+        "authors": [],
+        "start": 19,
+        "pdf": 20
+      },
+      {
+        "title": "IEEE Developing CASE Tool Evaluation Standard",
+        "authors": [],
+        "start": 19,
+        "pdf": 20,
+        "id": "20-2"
+      },
+      {
+        "title": "Terms in Transition",
+        "authors": [
+          "Chris Sittenauer",
+          "Mike Olsem"
+        ],
+        "start": 20,
+        "pdf": 21
+      }
+    ]
   },
   "75367": {
     "file": "60da4d08-8cd8-4cea-917e-28620b1e5368",
     "number": 29,
-    "articles": []
+    "articles": [
+      {
+        "title": "SEI Updates Capability Maturity Model",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Software Reengineering: How Much Will It Cost?",
+        "authors": [],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "AdaSAGE",
+        "authors": [],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "ABET – A Software Engineering Approach to ATE",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Environment Based Process Management System",
+        "authors": [],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "ASEET Symposium: Ada as an Educational Tool",
+        "authors": [
+          "Robert Firth"
+        ],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "A Software Reuse Environment",
+        "authors": [],
+        "start": 10,
+        "pdf": 11
+      },
+      {
+        "title": "Fourth Annual Software Technology Conference",
+        "authors": [],
+        "start": 11,
+        "pdf": 14
+      },
+      {
+        "title": "The National Energy Software Center",
+        "authors": [],
+        "start": 11,
+        "pdf": 14,
+        "id": "14-2"
+      },
+      {
+        "title": "CALS Expo ’91",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 12,
+        "pdf": 15
+      },
+      {
+        "title": "CALS Test Network",
+        "authors": [],
+        "start": 14,
+        "pdf": 17
+      },
+      {
+        "title": "USAF and STARS are Dealing CARDS",
+        "authors": [],
+        "start": 15,
+        "pdf": 18
+      },
+      {
+        "title": "NASA Software Technology",
+        "authors": [],
+        "start": 16,
+        "pdf": 19
+      }
+    ]
   },
   "75368": {
     "file": "ae23f420-5409-4c6f-b20c-2b53e85c0d58",
     "number": 28,
-    "articles": []
+    "articles": [
+      {
+        "title": "Starting a Software Reuse Effort at Your Company",
+        "authors": [],
+        "start": 1,
+        "pdf": 2,
+        "end": 6
+      },
+      {
+        "title": "Reengineering as a Software Maintenance Option",
+        "authors": [],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Communications Systems Center Activities",
+        "authors": [],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Official USAF Cost Model: REVIC",
+        "authors": [],
+        "start": 11,
+        "pdf": 12
+      },
+      {
+        "title": "Tool Critique: ALIS 2.1",
+        "authors": [],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "AJPO Inks Pact with SPC",
+        "authors": [],
+        "start": 13,
+        "pdf": 14
+      },
+      {
+        "title": "OO-ALC/TIS Software Engineering Process Group",
+        "authors": [],
+        "start": 15,
+        "pdf": 16
+      },
+      {
+        "title": "UCLA Engineering Short Course – Winter 1992",
+        "authors": [],
+        "start": 15,
+        "pdf": 16,
+        "id": "16-2"
+      },
+      {
+        "title": "Ada IC Databases Available",
+        "authors": [],
+        "start": 16,
+        "pdf": 17
+      }
+    ]
   },
   "75369": {
     "file": "4b7b1914-45bd-46e7-8ef8-713acaa94672",
     "number": 27,
-    "articles": []
+    "articles": [
+      {
+        "title": "Ada and C++: A Business Case Analysis",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Software Turnaround in 36 Hours",
+        "authors": [],
+        "start": 7,
+        "pdf": 5
+      },
+      {
+        "title": "Open Forum",
+        "authors": [],
+        "start": 8,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-8"
+      },
+      {
+        "title": "Navy Ada Bulletin Board",
+        "authors": [],
+        "start": 9,
+        "pdf": 6
+      },
+      {
+        "title": "Reengineering Old Software",
+        "authors": [],
+        "start": 10,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-10"
+      },
+      {
+        "title": "Fourth Annual Software Technology Conference",
+        "authors": [],
+        "start": 11,
+        "pdf": 7
+      },
+      {
+        "title": "Successful CASE Users",
+        "authors": [
+          "Lynn Satterthwaite"
+        ],
+        "start": 12,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-12"
+      },
+      {
+        "title": "Support for Pacer Frontier",
+        "authors": [
+          "Dale M. Shepherd"
+        ],
+        "start": 13,
+        "pdf": 8
+      }
+    ],
+    "note": "This scan contains only odd-numbered pages. The other entries come from the contents list."
   },
   "75370": {
     "file": "08631b13-85d7-4ff4-90e4-2ce1500a4c31",
-    "articles": []
+    "articles": [
+      {
+        "title": "STSC ’91 Conference Keynote Speech",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "STSC ’91 Joint Conference Summary",
+        "authors": [],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "OO-ALC SEPG Update",
+        "authors": [],
+        "start": 12,
+        "pdf": 13
+      },
+      {
+        "title": "Ada Packages",
+        "authors": [],
+        "start": 13,
+        "pdf": 14
+      }
+    ]
   },
   "75371": {
     "file": "83d5cd05-511f-4a97-8724-a2d11af143a4",
-    "articles": []
+    "articles": [
+      {
+        "title": "STSC Views: Customer Support",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "STSC Progress Report",
+        "authors": [
+          "Rudy Alder"
+        ],
+        "start": 3,
+        "pdf": 3
+      },
+      {
+        "title": "Toolbox/PC",
+        "authors": [
+          "Steve Parker"
+        ],
+        "start": 4,
+        "pdf": 4
+      },
+      {
+        "title": "Software Process Assessment",
+        "authors": [
+          "Gregory T. Daich"
+        ],
+        "start": 5,
+        "pdf": 5
+      },
+      {
+        "title": "JOVIAL Software Support Tool Search",
+        "authors": [],
+        "start": 6,
+        "pdf": 6
+      },
+      {
+        "title": "Free Run-Time Licenses",
+        "authors": [
+          "Les Dupaix"
+        ],
+        "start": 6,
+        "pdf": 6,
+        "id": "6-2"
+      },
+      {
+        "title": "Book Review: Defense System Software Project Management",
+        "authors": [
+          "Darwin Ray"
+        ],
+        "start": 7,
+        "pdf": 7
+      },
+      {
+        "title": "Artificial Intelligence Books",
+        "authors": [],
+        "start": 7,
+        "pdf": 7,
+        "id": "7-2"
+      },
+      {
+        "title": "NASA Adopts SEI Technology",
+        "authors": [],
+        "start": 8,
+        "pdf": 8
+      },
+      {
+        "title": "Ada – Ada – Ada – Ada – Ada",
+        "authors": [],
+        "start": 8,
+        "pdf": 8,
+        "id": "8-2"
+      },
+      {
+        "title": "New Air Force CALS Office",
+        "authors": [],
+        "start": 9,
+        "pdf": 9
+      }
+    ],
+    "note": "This scan skips printed page 2."
   },
   "75372": {
     "file": "740e56bd-2835-49db-8ed0-e7ecdc01a758",
-    "articles": []
+    "articles": [
+      {
+        "title": "STSC ’91 Software Conference: The Event",
+        "authors": [
+          "Steve Wirick"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Conference Nostalgia",
+        "authors": [
+          "Reuel Alder"
+        ],
+        "start": 1,
+        "pdf": 2,
+        "id": "2-2"
+      },
+      {
+        "title": "A Roman Consortium",
+        "authors": [],
+        "start": 3,
+        "pdf": null,
+        "contentsPage": 2,
+        "id": "listed-3"
+      },
+      {
+        "title": "In Memoriam",
+        "authors": [],
+        "start": 4,
+        "pdf": 4
+      },
+      {
+        "title": "Extendible Integration Support Environment",
+        "authors": [
+          "Kenneth W. Bollinger"
+        ],
+        "start": 6,
+        "pdf": 5
+      },
+      {
+        "title": "CLIPS/ADA",
+        "authors": [],
+        "start": 6,
+        "pdf": 5,
+        "id": "5-2"
+      },
+      {
+        "title": "Software Quality: The Deming Way to Software TQM (IV of IV)",
+        "authors": [
+          "Richard Zultner"
+        ],
+        "start": 7,
+        "pdf": 6
+      }
+    ],
+    "note": "This scan skips printed pages 3, 5 and 9. The contents list includes articles missing from the scan."
   },
   "75373": {
     "file": "4629a02d-d937-4c62-bee3-c991dbd32503",
-    "articles": []
+    "articles": [
+      {
+        "title": "JOVIAL Re-Engineering Tool Set",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "STSC ’91 Conference: Springtime in the Rockies",
+        "authors": [],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Introduction to MCCR Software Management Seminar",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "STARS Affiliates",
+        "authors": [],
+        "start": 5,
+        "pdf": 6,
+        "id": "6-2"
+      },
+      {
+        "title": "Toolbox/PC",
+        "authors": [],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Software Quality: The Deming Way to Software TQM (III of IV)",
+        "authors": [
+          "Richard Zultner"
+        ],
+        "start": 7,
+        "pdf": 8
+      }
+    ]
   },
   "75374": {
     "file": "3da739b9-cada-4052-bf33-78e8c0b455ad",
-    "articles": []
+    "articles": [
+      {
+        "title": "Software Process Assessments",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "To Disc or Not to Disk",
+        "authors": [
+          "George A. Klipper"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Software Quality: The Deming Way to Software TQM (II of IV)",
+        "authors": [
+          "Richard Zultner"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Scanners",
+        "authors": [
+          "Reed Sorensen"
+        ],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Real Time Ada Testbed",
+        "authors": [],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "RAPID",
+        "authors": [],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "AI Standards for ATE",
+        "authors": [],
+        "start": 11,
+        "pdf": 12
+      }
+    ]
   },
   "75375": {
     "file": "791f62fb-cd09-4d75-8e3f-e751a1f4f4fc",
-    "articles": []
+    "articles": [
+      {
+        "title": "Software Quality: The Deming Way to Software TQM (I of IV)",
+        "authors": [
+          "Richard Zultner"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Toolbox/PC: Information Exchange Software",
+        "authors": [
+          "Becky Egleston"
+        ],
+        "start": 4,
+        "pdf": 8
+      },
+      {
+        "title": "Assessment of Upper CASE Tools (Part III of IV)",
+        "authors": [],
+        "start": 5,
+        "pdf": 10
+      },
+      {
+        "title": "Electronic Reprogramming Center Information Manager",
+        "authors": [],
+        "start": 7,
+        "pdf": 14
+      },
+      {
+        "title": "STSC ’91 Conference: AAAP Presentation",
+        "authors": [],
+        "start": 8,
+        "pdf": 16
+      },
+      {
+        "title": "NASA—COSMIC—NASA",
+        "authors": [],
+        "start": 9,
+        "pdf": 18
+      },
+      {
+        "title": "Where You Can Call for Some Ada Information",
+        "authors": [],
+        "start": 9,
+        "pdf": 18,
+        "id": "18-2"
+      }
+    ]
   },
   "75376": {
     "file": "3c0e4c3f-7625-483b-a0d1-ce8c623c82fc",
-    "articles": []
+    "articles": [
+      {
+        "title": "STARS",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "STARS: S-Increment Objectives",
+        "authors": [],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Assessment of Upper CASE Tools (Part II of IV)",
+        "authors": [],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "STSC ’91",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Interactive SRU Diagnosis Using Neural Networks",
+        "authors": [
+          "Lloyd G. Allred"
+        ],
+        "start": 5,
+        "pdf": 6,
+        "id": "6-2"
+      },
+      {
+        "title": "Reusable Software",
+        "authors": [
+          "Trudy Levine"
+        ],
+        "start": 6,
+        "pdf": 7,
+        "end": 8
+      }
+    ]
   },
   "75377": {
     "file": "55694b39-5370-4d2b-904e-f2d14fcdccc2",
-    "articles": []
+    "articles": [
+      {
+        "title": "Air Force Policy on Programming Languages",
+        "authors": [
+          "Lloyd K. Mosemann II"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "A Document of Interest",
+        "authors": [],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "MIL-HDBK-347: Military Handbook on MCCR Software Support",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Electronic Bulletin Board",
+        "authors": [],
+        "start": 5,
+        "pdf": 6,
+        "id": "6-2"
+      },
+      {
+        "title": "Expert Avionics Code Modification",
+        "authors": [],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "On the Road with the STSC",
+        "authors": [],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "AJPO Correction",
+        "authors": [],
+        "start": 7,
+        "pdf": 8,
+        "id": "8-2"
+      },
+      {
+        "title": "STSC Goofs!",
+        "authors": [],
+        "start": 7,
+        "pdf": 8,
+        "id": "8-3"
+      },
+      {
+        "title": "Computer Resource Management Technology Program",
+        "authors": [],
+        "start": 8,
+        "pdf": 9
+      },
+      {
+        "title": "“Seamless” STSC",
+        "authors": [],
+        "start": 9,
+        "pdf": 10
+      },
+      {
+        "title": "Third Annual STSC Software Support Conference",
+        "authors": [],
+        "start": 9,
+        "pdf": 10,
+        "id": "10-2"
+      }
+    ]
   },
   "75378": {
     "file": "5ffb10c4-f3b4-47b4-b313-145a87a45d44",
-    "articles": []
+    "articles": [
+      {
+        "title": "Customer Support and STSC Service",
+        "authors": [
+          "Reuel Alder"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "The Assessment of Upper CASE Tools: Part 1 of IV",
+        "authors": [],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "“AutoTester”: A Tool Analysis",
+        "authors": [],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Electronic Bulletin Board System",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "“Logiscope”: A Tool Analysis",
+        "authors": [],
+        "start": 5,
+        "pdf": 6,
+        "id": "6-2"
+      },
+      {
+        "title": "Reorganization at the Ogden Air Logistics Command!",
+        "authors": [
+          "George A. Klipper"
+        ],
+        "start": 7,
+        "pdf": 8
+      }
+    ]
   },
   "75379": {
     "file": "783a9a13-005f-4b18-a309-eab0a692e21d",
-    "articles": []
+    "articles": [
+      {
+        "title": "Software Logistics & SOLE: 25th Annual Gathering in the Desert",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "STSC to Brief CASE Expo",
+        "authors": [
+          "George A. Klipper"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "CALS Focal Point Conference",
+        "authors": [],
+        "start": 3,
+        "pdf": 4,
+        "id": "4-2"
+      },
+      {
+        "title": "Ada Joint User’s Group Meeting (AdaJUG) and the Air Force Caucus",
+        "authors": [
+          "Shane Atkinson"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Still on the Road",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Military Handbook on Mission Critical Computer Resources Software",
+        "authors": [],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Dislocation and Deviation from Previous Coordinates in a Space & Time Continuum",
+        "authors": [
+          "George A. Klipper"
+        ],
+        "start": 6,
+        "pdf": 7,
+        "id": "7-2"
+      },
+      {
+        "title": "IEEE Software Reliability Engineering Sub-Committee",
+        "authors": [],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "F-15E Aircraft OFP",
+        "authors": [],
+        "start": 7,
+        "pdf": 8,
+        "id": "8-2"
+      },
+      {
+        "title": "SM-ALC Pacer Strike",
+        "authors": [],
+        "start": 7,
+        "pdf": 8,
+        "id": "8-3"
+      }
+    ]
   },
   "75380": {
     "file": "de8eb0b8-8cba-4d1c-b2f3-15d8b40e650f",
-    "articles": []
+    "articles": [
+      {
+        "title": "1990 Software Engineering & Small Computer Conference",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Evaluating Tools and Environments Concepts",
+        "authors": [
+          "Kevin Berk"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Applying Total Quality Management to Software",
+        "authors": [],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "On the Road Again “With a Slight Detour”",
+        "authors": [],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Ada Software Alliance",
+        "authors": [],
+        "start": 4,
+        "pdf": 5,
+        "id": "5-2"
+      },
+      {
+        "title": "SLCSE Assessment Begins",
+        "authors": [],
+        "start": 4,
+        "pdf": 5,
+        "id": "5-3"
+      },
+      {
+        "title": "MS/Grad Cert in Software Systems Engineering",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "STSC Brochure and STSC Software Strategy Plan",
+        "authors": [],
+        "start": 5,
+        "pdf": 6,
+        "id": "6-2"
+      },
+      {
+        "title": "Shuttle & Space Station Software",
+        "authors": [],
+        "start": 5,
+        "pdf": 6,
+        "id": "6-3"
+      }
+    ]
   },
   "75381": {
     "file": "81962eff-a3b6-4c8d-b8a3-20193cc4e61c",
-    "articles": []
+    "articles": [
+      {
+        "title": "Software Logistics",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "On the Road Again",
+        "authors": [],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Electronic Bulletin Board System (EBBS)",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "Ada on the Zenith PC",
+        "authors": [],
+        "start": 5,
+        "pdf": 6,
+        "id": "6-2"
+      },
+      {
+        "title": "Software Stalls Seawolf",
+        "authors": [],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "AdaNET",
+        "authors": [],
+        "start": 6,
+        "pdf": 7,
+        "id": "7-2"
+      },
+      {
+        "title": "Are You Overspending on Software Maintenance?",
+        "authors": [],
+        "start": 7,
+        "pdf": 8
+      },
+      {
+        "title": "Annotated Ada Reference Manual",
+        "authors": [],
+        "start": 7,
+        "pdf": 8,
+        "id": "8-2"
+      }
+    ]
   },
   "75382": {
     "file": "6f95d7fc-cd41-47a1-b75b-180c50c00c4f",
-    "articles": []
+    "articles": [
+      {
+        "title": "STSC 90’ Conference",
+        "authors": [
+          "Wayne Bates"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Software Tools and the STSC 90’ Conference",
+        "authors": [],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "REVIC",
+        "authors": [],
+        "start": 2,
+        "pdf": 3,
+        "id": "3-2"
+      },
+      {
+        "title": "Reflections of the 2nd Annual STSC Conference",
+        "authors": [],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "New Software Engineering Program",
+        "authors": [],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "New CASE Working Group",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "AJPO Budget Slashed",
+        "authors": [],
+        "start": 5,
+        "pdf": 6,
+        "id": "6-2"
+      },
+      {
+        "title": "F-111F/D Avionics",
+        "authors": [],
+        "start": 5,
+        "pdf": 6,
+        "id": "6-3"
+      }
+    ]
   },
   "75383": {
     "file": "2b60fff9-e8e6-4a12-a34f-5ca9d650ce6c",
-    "articles": []
+    "articles": [
+      {
+        "title": "STSC 90’ Conference: Springtime in the Rockies",
+        "authors": [
+          "George A. Klipper"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "STSC Toolbox/PC Disk System",
+        "authors": [],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Request for Information",
+        "authors": [],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Military Standard-1803",
+        "authors": [],
+        "start": 3,
+        "pdf": 4,
+        "id": "4-2"
+      },
+      {
+        "title": "Come on Down",
+        "authors": [],
+        "start": 3,
+        "pdf": 4,
+        "id": "4-3"
+      },
+      {
+        "title": "33,089 Software Programs",
+        "authors": [],
+        "start": 3,
+        "pdf": 4,
+        "id": "4-4"
+      }
+    ]
   },
   "75384": {
     "file": "4ebb5422-55fc-43d9-a40b-a7cec70acdda",
-    "articles": []
+    "articles": [
+      {
+        "title": "Evaluation and Validation of Ada Programming Support Environments (E & V of APSEs)",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Software Support Tool Questionnaire",
+        "authors": [
+          "Wayne L. Bates"
+        ],
+        "start": 1,
+        "pdf": 2,
+        "id": "2-2"
+      },
+      {
+        "title": "IBM – Rational – Lynx",
+        "authors": [
+          "George A. Klipper"
+        ],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "STSC Conference Highlights",
+        "authors": [],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "Follow-Up on Ada Computer Aided Instruction",
+        "authors": [],
+        "start": 3,
+        "pdf": 4,
+        "id": "4-2"
+      },
+      {
+        "title": "CMU Offers a Software Engineering Master Degree",
+        "authors": [],
+        "start": 3,
+        "pdf": 4,
+        "id": "4-3"
+      },
+      {
+        "title": "A Systems Development Strategy for Distributed and Heterogeneous Systems",
+        "authors": [
+          "Frank Smoyer"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Data Base of CASE Tools",
+        "authors": [],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "An Offer You Can’t Refuse",
+        "authors": [],
+        "start": 6,
+        "pdf": 7,
+        "id": "7-2"
+      },
+      {
+        "title": "Software for Clear Air Doppler Radar Display",
+        "authors": [],
+        "start": 6,
+        "pdf": 7,
+        "id": "7-3"
+      }
+    ]
   },
   "75385": {
     "file": "7e5a1dc2-0af2-4357-ade6-4d4cccb8fdd8",
-    "articles": []
+    "articles": [
+      {
+        "source": "75386-2",
+        "pdf": 2
+      },
+      {
+        "source": "75386-2-2",
+        "pdf": 2
+      },
+      {
+        "source": "75386-4",
+        "pdf": 3
+      },
+      {
+        "source": "75386-8",
+        "pdf": 5
+      },
+      {
+        "source": "75386-10",
+        "pdf": 6
+      },
+      {
+        "source": "75386-10-2",
+        "pdf": 6
+      },
+      {
+        "source": "75386-12",
+        "pdf": 7
+      }
+    ],
+    "duplicateOf": "75386",
+    "note": "NPS labels this record February 1990. The scan repeats the January 1990 issue without its blank pages. The articles below link to the dated January edition."
   },
   "75386": {
     "file": "7fd5369a-de9d-47ab-895d-00ba50b983e8",
-    "articles": []
+    "articles": [
+      {
+        "title": "Ada Computer Aided Instruction",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Automatic Test Equipment Software Support Environment",
+        "authors": [
+          "David Dooley"
+        ],
+        "start": 1,
+        "pdf": 2,
+        "id": "2-2"
+      },
+      {
+        "title": "Computer Aided Software Engineering Symposium",
+        "authors": [
+          "Glen Baker"
+        ],
+        "start": 2,
+        "pdf": 4
+      },
+      {
+        "title": "There Is a Place",
+        "authors": [],
+        "start": 4,
+        "pdf": 8
+      },
+      {
+        "title": "C-5B and B-1B Software Maintenance Training",
+        "authors": [],
+        "start": 5,
+        "pdf": 10
+      },
+      {
+        "title": "Software Maintenance Exercises from the SEI",
+        "authors": [],
+        "start": 5,
+        "pdf": 10,
+        "id": "10-2"
+      },
+      {
+        "title": "NASA’s COSMIC and Tech Briefs Software",
+        "authors": [],
+        "start": 6,
+        "pdf": 12
+      }
+    ]
   },
   "75387": {
     "file": "b06ad001-6e1f-45c2-ab38-6d02a74c4920",
-    "articles": []
+    "articles": [
+      {
+        "title": "Manager’s Report: Software Technology Conference",
+        "authors": [
+          "Wayne Bates"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Winter AdaJUG Meeting",
+        "authors": [
+          "Ray Szymanski"
+        ],
+        "start": 1,
+        "pdf": 2,
+        "id": "2-2"
+      },
+      {
+        "title": "Tailor Made",
+        "authors": [
+          "George A. Klipper"
+        ],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Artificial Intelligence",
+        "authors": [],
+        "start": 7,
+        "pdf": 8
+      }
+    ]
   },
   "75388": {
     "file": "eb21c31e-9047-4b48-ad3e-4ce01163c10c",
-    "articles": []
+    "articles": [
+      {
+        "title": "Manager’s Corner: Software Crisis",
+        "authors": [
+          "Reuel Alder"
+        ],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "COSMIC",
+        "authors": [
+          "George A. Klipper"
+        ],
+        "start": 1,
+        "pdf": 2,
+        "id": "2-2"
+      },
+      {
+        "title": "Software Technology Conference",
+        "authors": [],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Tools, Methods, Environments",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      },
+      {
+        "title": "AFLC Survey",
+        "authors": [],
+        "start": 6,
+        "pdf": 7
+      },
+      {
+        "title": "Electronic Bulletin Board (E.B.B.)",
+        "authors": [],
+        "start": 7,
+        "pdf": 8
+      }
+    ]
   },
   "75389": {
     "file": "c947f63f-784e-4655-9244-bb1bb2812ea5",
-    "articles": []
+    "articles": [
+      {
+        "title": "Manager’s Corner",
+        "authors": [],
+        "start": 1,
+        "pdf": 2
+      },
+      {
+        "title": "Ada NOW",
+        "authors": [],
+        "start": 1,
+        "pdf": 2,
+        "id": "2-2"
+      },
+      {
+        "title": "Electronic Bulletin Board System",
+        "authors": [],
+        "start": 2,
+        "pdf": 3
+      },
+      {
+        "title": "Artificial Intelligence (AI): AFLC Takes the AI Lead Within the Air Force",
+        "authors": [
+          "Joshephine Reno"
+        ],
+        "start": 3,
+        "pdf": 4
+      },
+      {
+        "title": "SEI Affiliates Program",
+        "authors": [],
+        "start": 4,
+        "pdf": 5
+      },
+      {
+        "title": "Definition: Cybernetics",
+        "authors": [],
+        "start": 5,
+        "pdf": 6
+      }
+    ]
   }
 }

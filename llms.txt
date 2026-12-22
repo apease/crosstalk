@@ -5,10 +5,10 @@
 ## Journal
 
 - [Home](https://crosstalk.nps.edu/): Journal scope and featured research.
-- [Research](https://crosstalk.nps.edu/research.html) lists indexed articles. Historical coverage is partial. Check the full issues for omitted material.
+- [Research](https://crosstalk.nps.edu/research.html) indexes articles from every archive record, including early newsletters. Some scans are incomplete. Routine notices may be omitted.
 - [Topics](https://crosstalk.nps.edu/topics.html) groups articles by subject.
-- [Article metadata](https://crosstalk.nps.edu/catalog.json) uses NPS handle suffixes as keys. The start and end fields refer to print, and pdf is the page in the NPS file.
-- [Issue archive](https://crosstalk.nps.edu/issues.html): Full issues are held by the Naval Postgraduate School in Calhoun.
+- [Article metadata](https://crosstalk.nps.edu/catalog.json) uses NPS handle suffixes as keys. The start and end fields refer to print, and pdf is the one-based page in the NPS file. When pdf is null, contentsPage links to a listing only. Duplicate scans refer to original records using source.
+- [Issue archive](https://crosstalk.nps.edu/issues.html): The Naval Postgraduate School hosts the scans in Calhoun. November 1994 has only a cover. The February 1990 scan repeats January 1990.
 - [Issue index](https://crosstalk.nps.edu/issues.json): Issue dates, available themes and repository links in JSON.
 - [For authors](https://crosstalk.nps.edu/authors.html): Article formats, submission checklist and editorial contact.
 - [Journal policy](https://crosstalk.nps.edu/CrossTalk_Policy.pdf): Authorship, peer review and submission policies.

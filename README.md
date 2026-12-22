@@ -18,7 +18,17 @@ without JavaScript. Filtering, style selection and copying use JavaScript.
    the actual issue. Supplements, covers and omissions can change offsets
    within an issue. Add `end` only when known. Optional `summary` and
    `keywords` should describe the paper. Article URLs use the issue key
-   and PDF page. Preserve old links when correcting a record.
+   and PDF page by default. Set a stable `id` for additional articles on
+   the same PDF page (e.g. `2-2` for the second article on PDF page 2).
+   Preserve old links when correcting a record.
+   - Use `authors: []` for an unverified byline. Use `etAl: true` when
+     the source names only the first author followed by et al.
+   - When the scan omits an article, use `pdf: null`, a unique `id` and
+     `contentsPage` pointing to the PDF page listing it. Add a `note` to
+     the issue explaining the omission and set `coverOnly: true` if needed.
+   - For a duplicate, set `duplicateOf` to the original issue key and
+     record each article's `source` (original issue key and article ID
+     joined by a hyphen) and `pdf` page in the duplicate scan.
 4. Run `python3 build_library.py` from the project root with Python 3.10+
    to rebuild articles, issues, topics, search results, citation tools and
    the sitemap. Review any obsolete files when removing records.
@@ -30,11 +40,17 @@ without JavaScript. Filtering, style selection and copying use JavaScript.
 
 The [NPS Calhoun series](https://calhoun.nps.edu/entities/series/fcb7e5ae-3429-46a2-b3b0-c7865552f1fe)
 provides the original PDFs, issue metadata and images. Thumbnails show the
-first available journal page, which may be an inside page. The catalog is
-a partial index derived from tables of contents, article openings and
-selected scanned issues. It is not a transcription of every issue.
-Verify bylines and page ranges against the linked originals before relying
-on them. Topic assignments use title and keyword rules in `build_library.py`.
+first available journal page, which may be an inside page. The index covers
+every archive record, including the early newsletters. It draws on tables
+of contents and article pages. Routine listings such as calendars and
+contact directories may be omitted. Check the linked originals for full
+bylines and page ranges. Topic assignments use title and keyword rules in
+`build_library.py`.
+
+The November 1994 archive file contains only the cover. Its entries link
+to the printed contents. The record labeled February 1990 repeats the
+January 1990 issue with different PDF pagination. Both records link to
+the same article pages so search results and citations use January.
 
 ## Templates and fonts
 
