@@ -5,6 +5,9 @@
 ## Journal
 
 - [Home](https://crosstalk.nps.edu/): Journal scope and featured research.
+- [Research](https://crosstalk.nps.edu/research.html) lists indexed articles. Historical coverage is partial. Check the full issues for omitted material.
+- [Topics](https://crosstalk.nps.edu/topics.html) groups articles by subject.
+- [Article metadata](https://crosstalk.nps.edu/catalog.json) uses NPS handle suffixes as keys. The start and end fields refer to print, and pdf is the page in the NPS file.
 - [Issue archive](https://crosstalk.nps.edu/issues.html): Full issues are held by the Naval Postgraduate School in Calhoun.
 - [Issue index](https://crosstalk.nps.edu/issues.json): Issue dates, available themes and repository links in JSON.
 - [For authors](https://crosstalk.nps.edu/authors.html): Article formats, submission checklist and editorial contact.
@@ -13,7 +16,7 @@
 
 ## Selected research
 
-Use printed page numbers for citations. The NPS PDF includes an additional cover sheet.
+Use printed page numbers for citations. PDF and print pagination can differ.
 
 - [Continuous Development Pipeline Performance Metrics Analysis](https://crosstalk.nps.edu/pipeline-performance.html): Brandon J. Baker, February 2022, pp. 31–42.
 - [Understanding and Securing the Software Supply Chain](https://crosstalk.nps.edu/software-supply-chain.html): Alexander Wright, August 2021, pp. 24–31.

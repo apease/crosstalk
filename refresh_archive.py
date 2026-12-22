@@ -21,7 +21,7 @@ def fetch():
         for entry in result["_embedded"]["objects"]:
             item = entry["_embedded"]["indexableObject"]
             handle = item["handle"]
-            title = item["name"].split("/", 1)[-1].strip()
+            title = item["name"].split("/", 1)[-1].strip().replace("Februrary", "February")
             year = re.search(r"[12][0-9]{3}", title)
             if not year or not re.fullmatch(r"10945/[0-9]+", handle):
                 raise ValueError(item["name"])
@@ -40,9 +40,12 @@ def render(issues):
     years = defaultdict(list)
     for handle, (year, title, theme) in issues.items():
         label = f"<span>{escape(theme)}</span>" if theme else ""
+        key = handle.rsplit("/", 1)[-1]
+        image = (f'<img src="covers/{key}.jpg" width="64" height="83" loading="lazy" alt="">'
+                 if Path(f"covers/{key}.jpg").is_file() else "")
         years[year].append(
-            f'          <li><a href="https://calhoun.nps.edu/handle/{handle}">'
-            f'<b>{escape(title)}</b>{label}</a></li>')
+            f'          <li><a href="issues/{key}.html">'
+            f'{image}<b>{escape(title)}</b>{label}</a></li>')
     for year in sorted(years, reverse=True):
         yield f'      <details{" open" if year == max(years) else ""}>'
         yield f'        <summary>{year}</summary>'

@@ -2,6 +2,9 @@
 from html.parser import HTMLParser
 from pathlib import Path
 import json
+import posixpath
+from html import escape
+from urllib.parse import unquote
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
@@ -56,6 +59,22 @@ def check_article(name, page, article):
     assert article["url"] == page.canonical, name
     assert article["headline"] == meta["citation_title"], name
     assert article["datePublished"] == meta["citation_publication_date"].replace("/", "-"), name
+    for style in ("APA", "IEEE", "Chicago"):
+        assert f'data-style="{style}"' in page.html, name
+    downloads = [unquote(url.split(",", 1)[1]) for url in page.links if url.startswith("data:")]
+    assert any("TY  - JOUR" in data and "TI  - " + article["headline"] in data for data in downloads), name
+    if name.startswith("articles/"):
+        for author in article["author"]:
+            assert escape(author["name"]) in page.html.split("</head>")[1], name
+        start = article["pageStart"]
+        assert start == int(meta["citation_firstpage"]), name
+        loc = f"p. {start}"
+        if "pageEnd" in article:
+            assert int(meta["citation_lastpage"]) == article["pageEnd"] >= start, name
+            loc = f'pp. {start}–{article["pageEnd"]}'
+        assert loc in page.html, name
+        assert any("@article{" in data and "pages = {" + str(start) in data for data in downloads), name
+        return
     assert article["author"]["name"] in page.html.split("</head>")[1], name
     start, end = article["pageStart"], article["pageEnd"]
     assert (start, end) == (int(meta["citation_firstpage"]), int(meta["citation_lastpage"])), name
@@ -66,7 +85,7 @@ def check_article(name, page, article):
 
 
 def check():
-    pages = {p.name: Page(p) for p in Path(".").glob("*.html")}
+    pages = {p.as_posix(): Page(p) for p in Path(".").rglob("*.html")}
     sitemap = ElementTree.parse("sitemap.xml").findall(".//{*}loc")
     assert {loc.text for loc in sitemap} == {page.canonical for page in pages.values()}
     assert len({p.meta["description"] for p in pages.values()}) == len(pages)
@@ -79,8 +98,8 @@ def check():
             target = urlsplit(link)
             if target.scheme:
                 continue
-            path = target.path or name
-            assert Path(path).is_file(), (name, link)
+            path = posixpath.normpath(posixpath.join(posixpath.dirname(name), target.path)) if target.path else name
+            assert path in pages or Path(path).is_file(), (name, link)
             if target.fragment and path in pages:
                 assert target.fragment in pages[path].ids, (name, link)
         for node in page.graph:
@@ -93,6 +112,15 @@ def check():
     assert records and len(records) == len(issues)
     body = pages["issues.html"].html.split("<!-- issues -->")[1].split("<!-- end issues -->")[0]
     assert body.strip() == "\n".join(render(records)).strip()
+    from build_library import prepare
+    _, articles = prepare()
+    for a in articles:
+        path, issue = a["path"], a["issue"]
+        assert path in pages["research.html"].links, path
+        assert "../" + path in pages[issue["path"]].links, path
+        assert issue["pdfurl"] + "#page=" + str(a["pdf"]) in pages[path].links, path
+        for slug in a["topics"]:
+            assert "../" + path in pages[f"topics/{slug}.html"].links, path
     print(f"Checked {len(pages)} pages and {len(issues)} issues.")
 
 
