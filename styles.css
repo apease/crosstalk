@@ -253,6 +253,15 @@ article h3 a:hover { text-decoration: underline; }
 #citation p { max-width: 72ch; margin: 1rem 0; overflow-wrap: anywhere; }
 #citation h2, .related h2 { font-size: 1.85rem; }
 .related li { margin-top: .9rem; }
+.policy-summary {
+  margin-bottom: 1.75rem;
+  padding: .9rem 1.2rem;
+  border-left: 4px solid var(--red);
+  background: #f2f6fa;
+  font-size: 1.1rem;
+  line-height: 1.55;
+}
+.policy-summary strong { color: var(--ink); }
 .guide { grid-template-columns: minmax(0, 2fr) minmax(18rem, 1fr); font-size: 1.1rem; line-height: 1.7; }
 .guide h2 { font-size: 1.85rem; margin: 2rem 0 1rem; }
 .guide aside { align-self: start; padding: 1.6rem; background: #f2f6fa; border-top: 3px solid var(--ink); font-size: 1rem; }
